@@ -11,19 +11,38 @@
 <div class="container">
 <br>
 <div class="warn-section"><p>The <a href="https://mbio.bas-net.by/cager/en/ribogrove.html">main website</a> where RiboGrove is hosted may be unavailable outside Belarus due to technical troubles and the overall disaster.<br>Hence this mirror has been created, and RiboGrove files are available through Zenodo.</p></div><br>
-<div class="warn-section"><p><strong>RiboGrove updates are temporarily suspended.</strong></p><p>The reason is new practices applied by NCBI curators. Before 2026, NCBI used to distinguish “WGS” (<strong>w</strong>hole <strong>g</strong>enome <strong>s</strong>hotgun sequencing) and “non-WGS” genome assemblies: “WGS” assemblies were typically of much poorer quality. Thus, “WGS” status served as a crude but useful indicator of poor assembly quality.</p><p>Now, since this distinction has been discontinued, and the “Assembly level” field is often misleading, we need new criteria to select genome assemblies of sufficient quality for inclusion in RiboGrove.</p><p><strong>We will continue updating RiboGrove as soon as we develop new robust criteria.</strong> We would be very grateful for any suggestion of such criteria (please see the <a href="#contacts">“Contacts”</a> section below).</p></div><br>
 <img src="img/RiboGrove_logo.png"><br><br>
 <p><a href="index.html">Home</a> / Release notes</p>
 <h1 class="archive-title">RiboGrove release notes</h1>
 
-<h2 style="margin-top: .5rem;">Release 28.234 (2026-03-24). Latest release.</h2>
+
+<h2 style="margin-top: .5rem;">Release 32.238 (2026-12-01).</h2>
+<p><i style="font-size: 14px;">No significant differences from the previous release.</i><br /> <a href="archive/ribogrove_32.238_en.html">Go to release 32.238.</a></p>
+<h2 style="margin-top: .5rem;">Release 31.237 (2026-11-30).</h2>
+<p><i style="font-size: 14px;">No significant differences from the previous release.</i><br /> <a href="archive/ribogrove_31.237_en.html">Go to release 31.237.</a></p>
+<h2 style="margin-top: .5rem;">Release 30.236 (2026-11-26).</h2>
+<p>
+<ol>
+  <li>Starting with RiboGrove 30.236, RiboGrove creation pipeline dismisses genomes of assembly level “Chromosome” and accepts “Complete genome” assemblies only.</li>
+</ol>
+<br /> <a href="archive/ribogrove_30.236_en.html">Go to release 30.236.</a></p>
+<h2 style="margin-top: .5rem;">Release 29.235 (2026-11-24).</h2>
+<p>
+<ol>
+  <li>New genome filtering procedure: 1) exclude genomes marked as “Excluded from RefSeq”; 2) exclude genomes of assembly level other than “Complete genome” or “Chromosome”; 3) remove genomes from the blacklist (assembly_blacklist.tsv); 4) exclude metagenomic assemblies; 5) exclude assemblies which don’t belong to the current RefSeq release; 6) exclude assemblies having at least one “unplaced-scaffold/unlocalized-scaffold” sequence; 7) exclude assemblies with sequences containing at lease three N’s in a row. Notably, the pipeline now does not remove all “whole genome shotgun” (“WGS”) assemblies, because since early 2026, NCBI marks all assemblies as “WGS”.</li>
+  <li>Updates category 3 criterion: degenerate bases in 16S rRNA genes <=> category 3.</li>
+  <li>Now, RiboGrove does not copy species names from new_taxdump as is. Now, for each assembly the pipeline checks the corresponding file ani_report.txt and assigns the name of the best-match type strain given that <a href="https://www.ncbi.nlm.nih.gov/datasets/docs/v2/data-processing/policies-annotation/quality/ani/">ANI>95.0% and AF>10%</a>.</li>
+  <li>Added 16S rRNA gene density calculation.</li>
+</ol>
+<br /> <a href="archive/ribogrove_29.235_en.html">Go to release 29.235.</a></p>
+
+<h2 style="margin-top: .5rem;">Release 28.234 (2026-03-24).</h2>
 <p>
 <ol>
 <li>We have updated the criteria for Category&nbsp;1 genome assembly. Starting with RiboGrove 28.234, genomes sequenced with “Oxford&nbsp;Nanopore&nbsp;+&nbsp;MGI” combination are also of Category&nbsp;1.</li>
 <li>Starting with RiboGrove 28.234, species are counted differently in the table “RiboGrove size” (see below). Previously, genomes that have “[Genus] sp.” in their “species” field in NCBI Taxonomy were counted as separate species. Now, they are ignored. They are also ignored in tables “16S rRNA gene lengths” and “16S rRNA gene copy number” (see below).</li>
 </ol>
-<br /> <a href="index.html">Go to release 28.234.</a></p>
-
+<br /> <a href="archive/ribogrove_28.234_en.html">Go to release 28.234.</a></p>
 <h2 style="margin-top: .5rem;">Release 27.233 (2026-02-03).</h2>
 <p><i style="font-size: 14px;">No significant differences from the previous release.</i><br /> <a href="archive/ribogrove_27.233_en.html">Go to release 27.233.</a></p>
 <h2 style="margin-top: .5rem;">Release 26.232 (2025-09-09).</h2>

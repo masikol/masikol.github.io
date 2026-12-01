@@ -13,8 +13,7 @@
 <div class="lang-section">
 <p>&#127760;&nbsp;<span class="active-lang">English</span> / <a href="latest_ribogrove_release_be.html">Беларуская</a> / <a href="latest_ribogrove_release_ua.html">Українська</a> / <a href="latest_ribogrove_release_ru.html">Русский</a></p>
 </div>
-<div class="warn-section"><p>The <a href="https://mbio.bas-net.by/cager/en/ribogrove.html">main website</a> where RiboGrove is hosted may be unavailable outside Belarus due to technical troubles and the overall disaster.<br>Hence this mirror has been created, and RiboGrove files are available through Zenodo (links are <a href="#downloads">below</a>).</div><br>
-<div class="warn-section"><p><strong>RiboGrove updates are temporarily suspended.</strong></p><p>The reason is new practices applied by NCBI curators. Before 2026, NCBI used to distinguish “WGS” (<strong>w</strong>hole <strong>g</strong>enome <strong>s</strong>hotgun sequencing) and “non-WGS” genome assemblies: “WGS” assemblies were typically of much poorer quality. Thus, “WGS” status served as a crude but useful indicator of poor assembly quality.</p><p>Now, since this distinction has been discontinued, and the “Assembly level” field is often misleading, we need new criteria to select genome assemblies of sufficient quality for inclusion in RiboGrove.</p><p><strong>We will continue updating RiboGrove as soon as we develop new robust criteria.</strong> We would be very grateful for any suggestion of such criteria (please see the <a href="#contacts">“Contacts”</a> section below).</p></div><br>
+<p><div class="warn-section">The <a href="https://mbio.bas-net.by/cager/en/ribogrove.html">main website</a> where RiboGrove is hosted may be unavailable outside Belarus due to technical troubles and the overall disaster.<br>Hence this mirror has been created, and RiboGrove files are available through Zenodo (links are <a href="#downloads">below</a>).</div></p><br>
 <h1 style="display:none">RiboGrove</h1>
 <img src="img/RiboGrove_logo.png"><br><br>
 <h2>Contents</h2>
@@ -28,7 +27,7 @@
 <li><a href="#downloads">Downloads</a>
 <ul class="ribogrove-nested-list">
   
-  <li><a href="#current-release">Latest RiboGrove release — 28.234</li>
+  <li><a href="#current-release">Latest RiboGrove release — 32.238</li>
   
   <li><a href="#release-archive">RiboGrove release archive</li>
   <li><a href="#release-notes">Release notes</li>
@@ -42,6 +41,8 @@
 <li><a href="#top-longest">Top-10 longest 16S rRNA genes</a></li>
 <li><a href="#top-shortest">Top-10 shortest 16S rRNA genes</a></li>
 <li><a href="#top-copy-num">Top-10 genomes with the largest 16S rRNA copy numbers</a></li>
+<li><a href="#top-density-highest">Top-10 genomes with the highest 16S rRNA gene density</a></li>
+<li><a href="#top-density-lowest">Top-10 genomes with the lowest 16S rRNA gene density</a></li>
 <li><a href="#top-var">Top-10 genomes with the highest intragenomic variability of 16S rRNA genes</a></li>
 <li><a href="#primers-coverages">Coverage of primer pairs for different V-regions of bacterial 16S rRNA genes</a></li>
 </ul>
@@ -83,13 +84,8 @@
 <ol style="list-style:none;">
   <li><strong>Category 1</strong> (the highest reliability). Genomes showing no signs of a low-quality assembly and sequenced either with PacBio technology or with a combination “Oxford&nbsp;Nanopore&nbsp;+&nbsp;Illumina” or “Oxford&nbsp;Nanopore&nbsp;+&nbsp;MGI”.</li>
   <li><strong>Category 2.</strong> Genomes showing no signs of a low-quality assembly and sequenced with any other technology (or the technology is not specified).</li>
-  <li><strong>Category 3</strong> (the lowest reliability). Genomes showing at least one sign of a low-quality assembly.</li>
+  <li><strong>Category 3</strong> (the lowest reliability). Genomes ерфе contain degenerate base(s) in 16S rRNA gene sequences.</li>
 </ol>
-<p>Signs of a low-quality assembly are the following:</p>
-<ul>
-  <li>The genome contains degenerate base(s) in 16S rRNA gene sequences.</li>
-  <li>The assembly includes at least one RefSeq record whose title contains the phrase “map unlocalized” and this record contains a 16S rRNA gene or a part of it.</li>
-</ul>
 <br>
 <p>The software used for the RiboGrove construction can be found in the following GitHub repository: <a href="https://github.com/masikol/ribogrove-tools">ribogrove-tools</a>.</p>
 <hr>
@@ -97,12 +93,12 @@
 <h2>Downloads</h2>
 <div id="current-release" class="pad-anchor"></div>
 
-<h3>Latest RiboGrove release — 28.234 (2026-03-24)</h3>
-<p>The release is based on RefSeq release 234.</p>
-<p>DOI of RiboGrove release 28.234: <a href="https://doi.org/10.5281/zenodo.19203399">10.5281/zenodo.19203399</a>.</p>
+<h3>Latest RiboGrove release — 32.238 (2026-12-01)</h3>
+<p>The release is based on RefSeq release 238.</p>
+<p>DOI of RiboGrove release 32.238: <a href="https://doi.org/10.5281/zenodo.24714906">10.5281/zenodo.24714906</a>.</p>
 <ul>
-<li>A fasta file of full-length 16S gene sequences. <a href="https://zenodo.org/records/19203399/files/ribogrove_28.234_sequences.fasta.gz?download=1">Download (gzipped fasta file, 11.52 MB)</a></li>
-<li>Metadata <a href="https://zenodo.org/records/19203399/files/metadata_ribogrove_28.234.zip?download=1">Download (zip archive 7.63 MB)</a><br>
+<li>A fasta file of full-length 16S gene sequences. <a href="https://zenodo.org/records/24714906/files/ribogrove_32.238_sequences.fasta.gz?download=1">Download (gzipped fasta file, 13.57 MB)</a></li>
+<li>Metadata <a href="https://zenodo.org/records/24714906/files/metadata_ribogrove_32.238.zip?download=1">Download (zip archive 10.46 MB)</a><br>
   <details>
     <summary><small>What information exactly does the metadata contain?</small></summary>
     <small>
@@ -144,6 +140,10 @@
         <span class="samp-highl">primer_pair_genomic_coverage.tsv</span><br>
         This is a TSV file which contains genomic coverage of primer pairs targeting different V-regions of 16S rRNA genes. For example, for <i>Enterobacteriaceae</i>, genomic coverage of a primer pair is the percent of <i>Enterobacteriaceae</i> genomes which contain at least one 16S rRNA gene that can (theoretically) produce a PCR product using the primer pair.
       </li>
+      <li>
+        <span class="samp-highl">16S_density.tsv</span><br>
+        This is a TSV file which contains 16S rRNA density values for each genome. Density is defined as 16S rRNA Gene Copy Number divided by genome size times 1 million base pairs, thus being the number of 16S rRNA genes per 1 megabase.
+      </li>
     </ol></small>
   </details>
 </li>
@@ -154,12 +154,7 @@
 <p>You can find all releases in the <a href="archive/ribogrove_archive_en.html">RiboGrove release archive</a>.</p>
 <div id="release-notes" class="pad-anchor"></div>
 <h3>Release notes</h3>
-<p>
-  <ol>
-    <li>We have updated the criteria for Category&nbsp;1 genome assembly. Starting with RiboGrove 28.234, genomes sequenced with “Oxford&nbsp;Nanopore&nbsp;+&nbsp;MGI” combination are also of Category&nbsp;1.</li>
-    <li>Starting with RiboGrove 28.234, species are counted differently in the table “RiboGrove size” (see below). Previously, genomes that have “[Genus] sp.” in their “species” field in NCBI Taxonomy were counted as separate species. Now, they are ignored. They are also ignored in tables “16S rRNA gene lengths” and “16S rRNA gene copy number” (see below).</li>
-  </ol>
-</p>
+<p><i>No important differences from the previous release.</i></p>
 <p>You can find notes to all RiboGrove releases on the <a href="ribogrove_release_notes_en.html">release notes page</a>.</p>
 <hr>
 <div id="summary" class="pad-anchor"></div>
@@ -171,45 +166,45 @@
 <tr><th></th><th class="numcol">Bacteria</th><th class="numcol">Archaea</th><th class="numcol">Total</th></tr>
 <tr class="sumtab-row">
 <td>Number of gene sequences</td>
-<td class="numcol">302,702</td>
-<td class="numcol">1,211</td>
-<td class="numcol">303,913</td>
+<td class="numcol">369,542</td>
+<td class="numcol">1,260</td>
+<td class="numcol">370,802</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of unique gene sequences</td>
-<td class="numcol">70,866</td>
-<td class="numcol">846</td>
-<td class="numcol">71,712</td>
+<td class="numcol">81,684</td>
+<td class="numcol">881</td>
+<td class="numcol">82,565</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of species</td>
-<td class="numcol">7,444</td>
-<td class="numcol">440</td>
-<td class="numcol">7,884</td>
+<td class="numcol">8,544</td>
+<td class="numcol">457</td>
+<td class="numcol">9,001</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of genomes</td>
-<td class="numcol">55,282</td>
-<td class="numcol">688</td>
-<td class="numcol">55,970</td>
+<td class="numcol">66,667</td>
+<td class="numcol">719</td>
+<td class="numcol">67,386</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of genomes of category 1</td>
-<td class="numcol">36,952</td>
-<td class="numcol">310</td>
-<td class="numcol">37,262</td>
+<td class="numcol">42,415</td>
+<td class="numcol">318</td>
+<td class="numcol">42,733</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of genomes of category 2</td>
-<td class="numcol">18,052</td>
-<td class="numcol">378</td>
-<td class="numcol">18,430</td>
+<td class="numcol">23,978</td>
+<td class="numcol">401</td>
+<td class="numcol">24,379</td>
 </tr>
 <tr class="sumtab-row">
 <td>Number of genomes of category 3</td>
-<td class="numcol">278</td>
+<td class="numcol">274</td>
 <td class="numcol">0</td>
-<td class="numcol">278</td>
+<td class="numcol">274</td>
 </tr>
 </tbody>
 </table>
@@ -231,17 +226,17 @@
 <tr class="sumtab-row">
 <td>Median (bp) <sup>*</sup></td>
 <td class="numcol">1,530.00</td>
-<td class="numcol">1,473.75</td>
+<td class="numcol">1,474.00</td>
 </tr>
 <tr class="sumtab-row">
 <td>75th percentile (bp) <sup>*</sup></td>
 <td class="numcol">1,542.00</td>
-<td class="numcol">1,486.00</td>
+<td class="numcol">1,485.00</td>
 </tr>
 <tr class="sumtab-row">
 <td>Average (bp) <sup>*</sup></td>
-<td class="numcol">1,527.91</td>
-<td class="numcol">1,492.09</td>
+<td class="numcol">1,527.90</td>
+<td class="numcol">1,491.43</td>
 </tr>
 <tr class="sumtab-row">
 <td>Mode (bp) <sup>*</sup></td>
@@ -255,8 +250,8 @@
 </tr>
 <tr class="sumtab-row">
 <td>Standard deviation (bp) <sup>*</sup></td>
-<td class="numcol">25.97</td>
-<td class="numcol">126.06</td>
+<td class="numcol">25.71</td>
+<td class="numcol">123.73</td>
 </tr>
 </tbody>
 </table>
@@ -270,105 +265,105 @@
 
 <tr class="sumtab-row">
 <td class="numcol">1</td>
-<td class="numcol">1,140</td>
-<td class="numcol">15.31</td>
-<td class="numcol">224</td>
-<td class="numcol">50.91</td>
+<td class="numcol">1,186</td>
+<td class="numcol">13.88</td>
+<td class="numcol">229</td>
+<td class="numcol">50.11</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">2</td>
-<td class="numcol">1,413</td>
-<td class="numcol">18.98</td>
-<td class="numcol">133</td>
-<td class="numcol">30.23</td>
+<td class="numcol">1,558</td>
+<td class="numcol">18.24</td>
+<td class="numcol">137</td>
+<td class="numcol">29.98</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">3</td>
-<td class="numcol">1,100</td>
-<td class="numcol">14.78</td>
-<td class="numcol">62</td>
-<td class="numcol">14.09</td>
+<td class="numcol">1,251</td>
+<td class="numcol">14.64</td>
+<td class="numcol">69</td>
+<td class="numcol">15.10</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">4</td>
-<td class="numcol">993</td>
-<td class="numcol">13.34</td>
-<td class="numcol">17</td>
-<td class="numcol">3.86</td>
+<td class="numcol">1,194</td>
+<td class="numcol">13.97</td>
+<td class="numcol">18</td>
+<td class="numcol">3.94</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">5</td>
-<td class="numcol">617</td>
-<td class="numcol">8.29</td>
+<td class="numcol">710</td>
+<td class="numcol">8.31</td>
 <td class="numcol">4</td>
-<td class="numcol">0.91</td>
+<td class="numcol">0.88</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">6</td>
-<td class="numcol">748</td>
-<td class="numcol">10.05</td>
+<td class="numcol">939</td>
+<td class="numcol">10.99</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">7</td>
-<td class="numcol">567</td>
-<td class="numcol">7.62</td>
+<td class="numcol">684</td>
+<td class="numcol">8.01</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">8</td>
-<td class="numcol">272</td>
-<td class="numcol">3.65</td>
+<td class="numcol">314</td>
+<td class="numcol">3.68</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">9</td>
-<td class="numcol">189</td>
-<td class="numcol">2.54</td>
+<td class="numcol">223</td>
+<td class="numcol">2.61</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">10</td>
-<td class="numcol">129</td>
-<td class="numcol">1.73</td>
+<td class="numcol">160</td>
+<td class="numcol">1.87</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">11</td>
-<td class="numcol">85</td>
-<td class="numcol">1.14</td>
+<td class="numcol">95</td>
+<td class="numcol">1.11</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">12</td>
-<td class="numcol">63</td>
-<td class="numcol">0.85</td>
+<td class="numcol">74</td>
+<td class="numcol">0.87</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">13</td>
-<td class="numcol">39</td>
-<td class="numcol">0.52</td>
+<td class="numcol">43</td>
+<td class="numcol">0.50</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">14</td>
-<td class="numcol">40</td>
-<td class="numcol">0.54</td>
+<td class="numcol">52</td>
+<td class="numcol">0.61</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">15</td>
-<td class="numcol">16</td>
+<td class="numcol">18</td>
 <td class="numcol">0.21</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
@@ -376,40 +371,47 @@
 <tr class="sumtab-row">
 <td class="numcol">16</td>
 <td class="numcol">11</td>
-<td class="numcol">0.15</td>
+<td class="numcol">0.13</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">17</td>
-<td class="numcol">8</td>
-<td class="numcol">0.11</td>
+<td class="numcol">12</td>
+<td class="numcol">0.14</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">18</td>
-<td class="numcol">3</td>
-<td class="numcol">0.04</td>
+<td class="numcol">5</td>
+<td class="numcol">0.06</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">19</td>
-<td class="numcol">3</td>
-<td class="numcol">0.04</td>
+<td class="numcol">4</td>
+<td class="numcol">0.05</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">20</td>
-<td class="numcol">3</td>
-<td class="numcol">0.04</td>
+<td class="numcol">4</td>
+<td class="numcol">0.05</td>
 <td class="numcol">0</td>
 <td class="numcol">0.00</td>
 </tr>
 <tr class="sumtab-row">
 <td class="numcol">22</td>
+<td class="numcol">2</td>
+<td class="numcol">0.02</td>
+<td class="numcol">0</td>
+<td class="numcol">0.00</td>
+</tr>
+<tr class="sumtab-row">
+<td class="numcol">23</td>
 <td class="numcol">1</td>
 <td class="numcol">0.01</td>
 <td class="numcol">0</td>
@@ -467,7 +469,7 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_020541245.1">GCF_020541245.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Thermoanaerobacter</i><br /><i>ethanolicus</i> strain JW 200</td>
+<td><i>Thermoanaerobacter</i> <i>siderophilus</i> strain SR4 JW 200</td>
 <td class="numcol">1,812</td>
 <td class="seqid-td">GCF_003722315.1:NZ_CP033580.1:456062-457873:plus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_003722315.1">GCF_003722315.1</a></td>
@@ -475,14 +477,8 @@
 <tr class="sumtab-row">
 <td><i>Nitrosophilus</i> <i>labii</i> strain HRV44</td>
 <td class="numcol">1,806</td>
-<td class="seqid-td">GCF_014466985.1:NZ_AP022826.1:1939914-1941719:minus<br>GCF_014466985.1:NZ_AP022826.1:1532588-1534393:minus<br>GCF_014466985.1:NZ_AP022826.1:1258017-1259822:minus</td>
+<td class="seqid-td">GCF_014466985.1:NZ_AP022826.1:1939914-1941719:minus<br>GCF_014466985.1:NZ_AP022826.1:1258017-1259822:minus<br>GCF_014466985.1:NZ_AP022826.1:1532588-1534393:minus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_014466985.1">GCF_014466985.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Agarivorans</i> sp. Z349TD_7</td>
-<td class="numcol">1,803</td>
-<td class="seqid-td">GCF_050870845.2:NZ_CP194040.2:4273139-4274941:minus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_050870845.2">GCF_050870845.2</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Agarivorans</i> sp. QJM3NY_29</td>
@@ -497,22 +493,28 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_050870855.2">GCF_050870855.2</a></td>
 </tr>
 <tr class="sumtab-row">
+<td><i>Agarivorans</i> sp. Z349TD_7</td>
+<td class="numcol">1,803</td>
+<td class="seqid-td">GCF_050870845.2:NZ_CP194040.2:4273139-4274941:minus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_050870845.2">GCF_050870845.2</a></td>
+</tr>
+<tr class="sumtab-row">
 <td><i>Sporomusa</i> <i>rhizae</i> strain DSM 16652</td>
 <td class="numcol">1,802</td>
 <td class="seqid-td">GCF_041428845.1:NZ_CP156925.1:3123180-3124981:minus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_041428845.1">GCF_041428845.1</a></td>
 </tr>
 <tr class="sumtab-row">
+<td><i>Sporomusa</i> <i>ovata</i> strain DSM 2662</td>
+<td class="numcol">1,793</td>
+<td class="seqid-td">GCF_000445445.2:NZ_CP146301.1:2133888-2135680:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000445445.2">GCF_000445445.2</a></td>
+</tr>
+<tr class="sumtab-row">
 <td><i>Gelria</i> sp. Kuro-4</td>
 <td class="numcol">1,788</td>
 <td class="seqid-td">GCF_019668485.1:NZ_AP024619.1:2016182-2017969:minus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019668485.1">GCF_019668485.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Helicobacter</i> <i>mastomyrinus</i> strain Hm-17</td>
-<td class="numcol">1,785</td>
-<td class="seqid-td">GCF_039555295.1:NZ_CP145316.1:765140-766924:minus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_039555295.1">GCF_039555295.1</a></td>
 </tr>
 </tbody></table>
 <table class="sum-table"><tbody>
@@ -533,7 +535,7 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000007225.1">GCF_000007225.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Pyrobaculum</i> <i>arsenaticum</i> strain DSM 13514</td>
+<td><i>Pyrobaculum</i> <i>oguniense</i> strain DSM 13514</td>
 <td class="numcol">2,212</td>
 <td class="seqid-td">GCF_000016385.1:NC_009376.1:623323-625534:minus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000016385.1">GCF_000016385.1</a></td>
@@ -549,6 +551,12 @@
 <td class="numcol">2,197</td>
 <td class="seqid-td">GCF_000019805.1:NC_010525.1:690419-692615:plus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000019805.1">GCF_000019805.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Fervidicoccus</i> sp. SLHALR4</td>
+<td class="numcol">2,142</td>
+<td class="seqid-td">GCF_058692745.1:NZ_CP182483.1:876247-878388:minus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_058692745.1">GCF_058692745.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Ca.</i> Mancarchaeum acidiphilum strain Mia14</td>
@@ -573,12 +581,6 @@
 <td class="numcol">1,650</td>
 <td class="seqid-td">GCF_000591035.1:NC_022521.1:1165168-1166817:minus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000591035.1">GCF_000591035.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Pyrolobus</i> <i>fumarii</i> strain 1A</td>
-<td class="numcol">1,576</td>
-<td class="seqid-td">GCF_000223395.1:NC_015931.1:84671-86246:minus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000223395.1">GCF_000223395.1</a></td>
 </tr>
 </tbody></table>
 
@@ -620,16 +622,16 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_002814095.1">GCF_002814095.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Mameliella</i> <i>alba</i> strain KU6B</td>
+<td><i>Antarctobacter</i> <i>albus</i> strain KU6B</td>
 <td class="numcol">1,449</td>
-<td class="seqid-td">GCF_011405015.1:NZ_AP022337.1:1420943-1422391:plus<br>GCF_011405015.1:NZ_AP022337.1:267140-268588:plus<br>GCF_011405015.1:NZ_AP022337.1:3191212-3192660:minus</td>
+<td class="seqid-td">GCF_011405015.1:NZ_AP022337.1:1420943-1422391:plus<br>GCF_011405015.1:NZ_AP022337.1:3191212-3192660:minus<br>GCF_011405015.1:NZ_AP022337.1:267140-268588:plus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_011405015.1">GCF_011405015.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Mameliella</i> sp. </td>
+<td><i>Sagittula</i> sp. MA-2</td>
 <td class="numcol">1,449</td>
-<td class="seqid-td">GCF_965249415.1:NZ_OZ252233.1:3463560-3465008:minus<br>GCF_965249415.1:NZ_OZ252233.1:1895495-1896943:plus<br>GCF_965249415.1:NZ_OZ252233.1:702863-704311:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_965249415.1">GCF_965249415.1</a></td>
+<td class="seqid-td">GCF_030126985.1:NZ_CP126145.1:439-1887:plus<br>GCF_030126985.1:NZ_CP126145.1:2907211-2908659:minus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_030126985.1">GCF_030126985.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Sagittula</i> <i>stellata</i> strain E-37</td>
@@ -638,16 +640,16 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_039724765.1">GCF_039724765.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Sagittula</i> sp. MA-2</td>
-<td class="numcol">1,449</td>
-<td class="seqid-td">GCF_030126985.1:NZ_CP126145.1:2907211-2908659:minus<br>GCF_030126985.1:NZ_CP126145.1:439-1887:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_030126985.1">GCF_030126985.1</a></td>
+<td><i>Clostridioides</i> <i>difficile</i> strain Cd18</td>
+<td class="numcol">1,450</td>
+<td class="seqid-td">GCF_018884705.1:NZ_CP037806.1:136016-137465:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018884705.1">GCF_018884705.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Mameliella</i> sp. </td>
-<td class="numcol">1,449</td>
-<td class="seqid-td">GCF_965277915.1:NZ_OZ255849.1:4859504-4860952:plus<br>GCF_965277915.1:NZ_OZ255849.1:1028793-1030241:plus<br>GCF_965277915.1:NZ_OZ255849.1:2596915-2598363:minus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_965277915.1">GCF_965277915.1</a></td>
+<td><i>Hyphomonas</i> sp. FCG-A18</td>
+<td class="numcol">1,451</td>
+<td class="seqid-td">GCF_045287255.1:NZ_CP137142.1:462910-464360:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_045287255.1">GCF_045287255.1</a></td>
 </tr>
 </tbody></table>
   <details>
@@ -656,10 +658,10 @@
   <tr><th class="alnleft">Organism</th><th class="numcol">Gene length (bp)</th><th class="alnleft">RiboGrove Sequence ID(s)</th><th class="alnleft">Assembly<br>accession</th></tr>
   
   <tr class="sumtab-row">
-  <td><i>Mameliella</i> sp. </td>
-  <td class="numcol">1,449</td>
-  <td class="seqid-td">GCF_965212485.1:NZ_OZ243118.1:3042962-3044410:plus<br>GCF_965212485.1:NZ_OZ243118.1:4611080-4612528:minus<br>GCF_965212485.1:NZ_OZ243118.1:780420-781868:minus</td>
-  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_965212485.1">GCF_965212485.1</a></td>
+  <td><i>Hyphomonas</i> sp. ske169</td>
+  <td class="numcol">1,451</td>
+  <td class="seqid-td">GCF_056850855.1:NZ_CP096146.1:2667956-2669406:plus</td>
+  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_056850855.1">GCF_056850855.1</a></td>
   </tr>
   
   </tbody></table>
@@ -688,10 +690,22 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_004114375.1">GCF_004114375.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Methanomethylophilus</i><br /><i>alvi</i> strain MGYG-HGUT-02456</td>
+<td><i>Ca.</i> Methanomethylophilus alvi strain Mx1201 Mx-05</td>
 <td class="numcol">1,466</td>
-<td class="seqid-td">GCF_902387285.1:NZ_LR699000.1:283607-285072:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_902387285.1">GCF_902387285.1</a></td>
+<td class="seqid-td">GCF_003711245.1:NZ_CP017686.1:283608-285073:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_003711245.1">GCF_003711245.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanospirillum</i> <i>purgamenti</i> strain GP1</td>
+<td class="numcol">1,466</td>
+<td class="seqid-td">GCF_019263745.1:NZ_CP077107.1:1365502-1366967:minus<br>GCF_019263745.1:NZ_CP077107.1:4649-6114:plus<br>GCF_019263745.1:NZ_CP077107.1:1359562-1361027:minus<br>GCF_019263745.1:NZ_CP077107.1:1986020-1987485:minus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019263745.1">GCF_019263745.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanospirillum</i> <i>hungatei</i> strain JF-1</td>
+<td class="numcol">1,466</td>
+<td class="seqid-td">GCF_000013445.1:NC_007796.1:1301079-1302544:minus<br>GCF_000013445.1:NC_007796.1:39814-41279:plus<br>GCF_000013445.1:NC_007796.1:3507609-3509074:minus<br>GCF_000013445.1:NC_007796.1:3501525-3502990:minus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000013445.1">GCF_000013445.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Salinirubellus</i> <i>litoreus</i> strain SYNS196</td>
@@ -700,34 +714,22 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_037335815.1">GCF_037335815.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Salinirubellus</i> <i>salinus</i> strain ZS-35-S2</td>
+<td><i>Methanomethylophilus</i> <i>alvi</i> strain MGYG-HGUT-02456</td>
 <td class="numcol">1,466</td>
-<td class="seqid-td">GCF_025231485.1:NZ_CP104003.1:3070232-3071697:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_025231485.1">GCF_025231485.1</a></td>
+<td class="seqid-td">GCF_902387285.1:NZ_LR699000.1:283607-285072:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_902387285.1">GCF_902387285.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanospirillum</i> <i>purgamenti</i> strain J.3.6.1-F.2.7.3</td>
+<td class="numcol">1,466</td>
+<td class="seqid-td">GCF_018502485.1:NZ_CP075546.1:1727419-1728884:plus<br>GCF_018502485.1:NZ_CP075546.1:825954-827419:plus<br>GCF_018502485.1:NZ_CP075546.1:872641-874106:plus<br>GCF_018502485.1:NZ_CP075546.1:133354-134819:plus</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018502485.1">GCF_018502485.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Natronomonas</i> <i>marina</i> strain ZY43</td>
 <td class="numcol">1,466</td>
 <td class="seqid-td">GCF_024298905.1:NZ_CP101154.1:18680-20145:plus</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_024298905.1">GCF_024298905.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Methanospirillum</i> <i>stamsii</i> strain Pt1</td>
-<td class="numcol">1,466</td>
-<td class="seqid-td">GCF_046244385.1:NZ_CP176366.1:2035802-2037267:plus<br>GCF_046244385.1:NZ_CP176366.1:3625347-3626812:minus<br>GCF_046244385.1:NZ_CP176366.1:1311724-1313189:plus<br>GCF_046244385.1:NZ_CP176366.1:2042927-2044392:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_046244385.1">GCF_046244385.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Methanospirillum</i> <i>purgamenti</i> strain GP1</td>
-<td class="numcol">1,466</td>
-<td class="seqid-td">GCF_019263745.1:NZ_CP077107.1:1365502-1366967:minus<br>GCF_019263745.1:NZ_CP077107.1:1359562-1361027:minus<br>GCF_019263745.1:NZ_CP077107.1:1986020-1987485:minus<br>GCF_019263745.1:NZ_CP077107.1:4649-6114:plus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019263745.1">GCF_019263745.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Methanospirillum</i> <i>hungatei</i> strain JF-1</td>
-<td class="numcol">1,466</td>
-<td class="seqid-td">GCF_000013445.1:NC_007796.1:39814-41279:plus<br>GCF_000013445.1:NC_007796.1:3501525-3502990:minus<br>GCF_000013445.1:NC_007796.1:3507609-3509074:minus<br>GCF_000013445.1:NC_007796.1:1301079-1302544:minus</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000013445.1">GCF_000013445.1</a></td>
 </tr>
 </tbody></table>
   <details>
@@ -736,31 +738,10 @@
   <tr><th class="alnleft">Organism</th><th class="numcol">Gene length (bp)</th><th class="alnleft">RiboGrove Sequence ID(s)</th><th class="alnleft">Assembly<br>accession</th></tr>
   
   <tr class="sumtab-row">
-  <td><i>Ca.</i> Methanomethylophilus alvi strain Mx1201</td>
+  <td><i>Salinirubellus</i> <i>salinus</i> strain ZS-35-S2</td>
   <td class="numcol">1,466</td>
-  <td class="seqid-td">GCF_000300255.2:NC_020913.1:283607-285072:plus</td>
-  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000300255.2">GCF_000300255.2</a></td>
-  </tr>
-  
-  <tr class="sumtab-row">
-  <td><i>Methanomethylophilus</i> <i>alvi</i> strain Mx-05</td>
-  <td class="numcol">1,466</td>
-  <td class="seqid-td">GCF_003711245.1:NZ_CP017686.1:283608-285073:plus</td>
-  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_003711245.1">GCF_003711245.1</a></td>
-  </tr>
-  
-  <tr class="sumtab-row">
-  <td><i>Methanospirillum</i> <i>purgamenti</i> strain J.3.6.1-F.2.7.3</td>
-  <td class="numcol">1,466</td>
-  <td class="seqid-td">GCF_018502485.1:NZ_CP075546.1:133354-134819:plus<br>GCF_018502485.1:NZ_CP075546.1:872641-874106:plus<br>GCF_018502485.1:NZ_CP075546.1:825954-827419:plus<br>GCF_018502485.1:NZ_CP075546.1:1727419-1728884:plus</td>
-  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018502485.1">GCF_018502485.1</a></td>
-  </tr>
-  
-  <tr class="sumtab-row">
-  <td><i>Natronomonas</i> <i>halophila</i> strain C90</td>
-  <td class="numcol">1,466</td>
-  <td class="seqid-td">GCF_013391085.1:NZ_CP058334.1:1530622-1532087:minus</td>
-  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_013391085.1">GCF_013391085.1</a></td>
+  <td class="seqid-td">GCF_025231485.1:NZ_CP104003.1:3070232-3071697:plus</td>
+  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_025231485.1">GCF_025231485.1</a></td>
   </tr>
   
   <tr class="sumtab-row">
@@ -768,6 +749,27 @@
   <td class="numcol">1,466</td>
   <td class="seqid-td">GCF_024300825.1:NZ_CP101323.1:2500564-2502029:plus</td>
   <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_024300825.1">GCF_024300825.1</a></td>
+  </tr>
+  
+  <tr class="sumtab-row">
+  <td><i>Methanospirillum</i> <i>stamsii</i> strain Pt1</td>
+  <td class="numcol">1,466</td>
+  <td class="seqid-td">GCF_046244385.1:NZ_CP176366.1:2035802-2037267:plus<br>GCF_046244385.1:NZ_CP176366.1:2042927-2044392:plus<br>GCF_046244385.1:NZ_CP176366.1:3625347-3626812:minus<br>GCF_046244385.1:NZ_CP176366.1:1311724-1313189:plus</td>
+  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_046244385.1">GCF_046244385.1</a></td>
+  </tr>
+  
+  <tr class="sumtab-row">
+  <td><i>Methanomethylophilus</i> <i>alvi</i> strain Mx1201</td>
+  <td class="numcol">1,466</td>
+  <td class="seqid-td">GCF_000300255.2:NC_020913.1:283607-285072:plus</td>
+  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000300255.2">GCF_000300255.2</a></td>
+  </tr>
+  
+  <tr class="sumtab-row">
+  <td><i>Natronomonas</i> <i>halophila</i> strain C90</td>
+  <td class="numcol">1,466</td>
+  <td class="seqid-td">GCF_013391085.1:NZ_CP058334.1:1530622-1532087:minus</td>
+  <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_013391085.1">GCF_013391085.1</a></td>
   </tr>
   
   </tbody></table>
@@ -801,9 +803,24 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_949787665.1">GCF_949787665.1</a></td>
 </tr>
 <tr class="sumtab-row">
+<td><i>Clostridium</i> sp. CS1-1</td>
+<td class="numcol">23</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_056135525.1">GCF_056135525.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Domibacillus</i> <i>indicus</i> strain D99</td>
+<td class="numcol">23</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_060754525.1">GCF_060754525.1</a></td>
+</tr>
+<tr class="sumtab-row">
 <td><i>Mesobacillus</i> <i>maritimus</i> strain ADH-29</td>
 <td class="numcol">22</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_044803185.1">GCF_044803185.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Neobacillus</i> <i>bataviensis</i> strain F53</td>
+<td class="numcol">22</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_056712425.1">GCF_056712425.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Photobacterium</i> <i>damselae</i> strain Pdd1411</td>
@@ -811,24 +828,9 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_030168855.1">GCF_030168855.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Peribacillus</i> <i>asahii</i> strain KF4</td>
-<td class="numcol">21</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_023823975.1">GCF_023823975.1</a></td>
-</tr>
-<tr class="sumtab-row">
 <td><i>Photobacterium</i> <i>leiognathi</i> strain Sr3.10</td>
 <td class="numcol">21</td>
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_048537505.1">GCF_048537505.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Photobacterium</i> <i>damselae</i> strain Phdp Wu-1</td>
-<td class="numcol">21</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_003130755.1">GCF_003130755.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Aneurinibacillus</i> sp. Ricciae_BoGa-3</td>
-<td class="numcol">21</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_028421645.1">GCF_028421645.1</a></td>
 </tr>
 </tbody></table>
   <details>
@@ -840,6 +842,24 @@
     <td><i>Photobacterium</i> <i>leiognathi</i> strain Sr3.21</td>
     <td class="numcol">21</td>
     <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_048537525.1">GCF_048537525.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Photobacterium</i> <i>damselae</i> strain Phdp Wu-1</td>
+    <td class="numcol">21</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_003130755.1">GCF_003130755.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Peribacillus</i> <i>asahii</i> strain KF4</td>
+    <td class="numcol">21</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_023823975.1">GCF_023823975.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Aneurinibacillus</i> sp. Ricciae_BoGa-3</td>
+    <td class="numcol">21</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_028421645.1">GCF_028421645.1</a></td>
     </tr>
     
   </tbody></table>
@@ -855,14 +875,9 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_052657215.1">GCF_052657215.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Natronorubrum</i> <i>aibiense</i> strain 7-3</td>
+<td><i>Methanococcoides</i> <i>orientis</i> strain LMO-1</td>
 <td class="numcol">5</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_009392895.1">GCF_009392895.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Methanolobus</i> sp. ZRKC3</td>
-<td class="numcol">5</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_045291275.1">GCF_045291275.1</a></td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_021184045.1">GCF_021184045.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Natrinema</i> sp. SYSU A 869</td>
@@ -870,14 +885,9 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019879105.1">GCF_019879105.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Methanococcoides</i> <i>orientis</i> strain LMO-1</td>
+<td><i>Natronorubrum</i> <i>aibiense</i> strain 7-3</td>
 <td class="numcol">5</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_021184045.1">GCF_021184045.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Methanoplanus</i> <i>endosymbiosus</i> strain DSM 3599</td>
-<td class="numcol">5</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_024662215.1">GCF_024662215.1</a></td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_009392895.1">GCF_009392895.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Natronorubrum</i> <i>bangense</i> strain JCM 10635</td>
@@ -885,14 +895,24 @@
 <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_004799645.1">GCF_004799645.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Haloterrigena</i> <i>salifodinae</i> strain BOL5-1</td>
-<td class="numcol">4</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_016906025.1">GCF_016906025.1</a></td>
+<td><i>Methanococcoides</i> sp. DA23</td>
+<td class="numcol">5</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_057593895.1">GCF_057593895.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Methanospirillum</i> <i>hungatei</i> strain JF-1</td>
+<td><i>Methanoplanus</i> <i>endosymbiosus</i> strain DSM 3599</td>
+<td class="numcol">5</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_024662215.1">GCF_024662215.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanolobus</i> sp. ZRKC3</td>
+<td class="numcol">5</td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_045291275.1">GCF_045291275.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanolobus</i> <i>mangrovi</i> strain FTZ2</td>
 <td class="numcol">4</td>
-<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000013445.1">GCF_000013445.1</a></td>
+<td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_031312535.1">GCF_031312535.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Methanosphaera</i> <i>stadtmanae</i> strain DSM 3091</td>
@@ -907,33 +927,9 @@
   <tr><th class="alnleft">Organism</th><th class="numcol">Copy number</th><th class="alnleft">Assembly<br>accession</th></tr>
     
     <tr class="sumtab-row">
-    <td><i>Methanococcus</i> <i>vannielii</i> strain SB</td>
+    <td><i>Methanospirillum</i> <i>purgamenti</i> strain GP1</td>
     <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000017165.1">GCF_000017165.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Methanospirillum</i> <i>purgamenti</i> strain J.3.6.1-F.2.7.3</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018502485.1">GCF_018502485.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Haloarcula</i> <i>marismortui</i> strain ATCC 33800</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018200015.1">GCF_018200015.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Methanococcoides</i> sp. FTZ1</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_052057775.1">GCF_052057775.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Methanospirillum</i> <i>stamsii</i> strain Pt1</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_046244385.1">GCF_046244385.1</a></td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019263745.1">GCF_019263745.1</a></td>
     </tr>
     
     <tr class="sumtab-row">
@@ -943,27 +939,15 @@
     </tr>
     
     <tr class="sumtab-row">
-    <td><i>Methanolobus</i> <i>sediminis</i> strain FTZ6</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_031312595.1">GCF_031312595.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Methanogenium</i> sp. S4BF</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_029633965.1">GCF_029633965.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Methanolobus</i> sp. WCC4</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_038022665.1">GCF_038022665.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
     <td><i>Methanogenium</i> <i>organophilum</i> strain DSM 3596</td>
     <td class="numcol">4</td>
     <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_026684035.1">GCF_026684035.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanococcus</i> <i>vannielii</i> strain SB</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000017165.1">GCF_000017165.1</a></td>
     </tr>
     
     <tr class="sumtab-row">
@@ -973,9 +957,81 @@
     </tr>
     
     <tr class="sumtab-row">
-    <td><i>Methanospirillum</i> <i>purgamenti</i> strain GP1</td>
+    <td><i>Methanolobus</i> sp. WCC4</td>
     <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_019263745.1">GCF_019263745.1</a></td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_038022665.1">GCF_038022665.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Haloterrigena</i> <i>salifodinae</i> strain BOL5-1</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_016906025.1">GCF_016906025.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Haloarcula</i> <i>marismortui</i> strain ATCC 33800</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018200015.1">GCF_018200015.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanochimaera</i> <i>problematica</i> strain FWC-SCC4</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_032878975.1">GCF_032878975.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanogenium</i> sp. S4BF</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_029633965.1">GCF_029633965.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Halomicrobium</i> <i>salinisoli</i> strain TH30</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_020405245.1">GCF_020405245.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanolobus</i> <i>sediminis</i> strain FTZ6</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_031312595.1">GCF_031312595.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanospirillum</i> <i>stamsii</i> strain Pt1</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_046244385.1">GCF_046244385.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanospirillum</i> <i>purgamenti</i> strain J.3.6.1-F.2.7.3</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_018502485.1">GCF_018502485.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanococcoides</i> <i>mangrovi</i> strain FTZ1</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_052057775.1">GCF_052057775.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Methanospirillum</i> <i>hungatei</i> strain JF-1</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000013445.1">GCF_000013445.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Halomicrobium</i> <i>salinisoli</i> strain LT50</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_020405185.1">GCF_020405185.1</a></td>
+    </tr>
+    
+    <tr class="sumtab-row">
+    <td><i>Natronococcus</i> <i>occultus</i> strain SP4</td>
+    <td class="numcol">4</td>
+    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000328685.1">GCF_000328685.1</a></td>
     </tr>
     
     <tr class="sumtab-row">
@@ -991,44 +1047,321 @@
     </tr>
     
     <tr class="sumtab-row">
-    <td><i>Methanochimaera</i> <i>problematica</i> strain FWC-SCC4</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_032878975.1">GCF_032878975.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Natronococcus</i> <i>occultus</i> strain SP4</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_000328685.1">GCF_000328685.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Halomicrobium</i> <i>salinisoli</i> strain LT50</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_020405185.1">GCF_020405185.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
     <td><i>Natrinema</i> <i>thermotolerans</i> strain A29</td>
     <td class="numcol">4</td>
     <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_031165565.1">GCF_031165565.1</a></td>
     </tr>
     
-    <tr class="sumtab-row">
-    <td><i>Methanolobus</i> <i>mangrovi</i> strain FTZ2</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_031312535.1">GCF_031312535.1</a></td>
-    </tr>
-    
-    <tr class="sumtab-row">
-    <td><i>Halomicrobium</i> <i>salinisoli</i> strain TH30</td>
-    <td class="numcol">4</td>
-    <td><a href="https://ncbi.nlm.nih.gov/datasets/genome/GCF_020405245.1">GCF_020405245.1</a></td>
-    </tr>
-    
   </tbody></table>
   </details>
 
+<div id="top-density-highest" class="pad-anchor"></div>
+<table class="sum-table"><caption>Top-10 genomes with the highest density of 16S rRNA genes
+</caption>
+<tbody>
+<tr><th class="alnleft">Organism</th><th class="numcol">16S rRNA gene<br />density<sup> *</sup></th><th class="numcol">16S rRNA gene<br />copy number</th><th class="numcol">Genome size</th><th class="alnleft">Assembly<br>accession</th></tr>
+<tr>
+<td colspan="6" class="subhead">Bacteria</td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Ca.</i> Tremblayella sp. 54826</td>
+<td class="numcol">13.883</td>
+<td class="numcol">2</td>
+<td class="numcol">144,066</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_964031255.1">GCF_964031255.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Ca.</i> Nardonella sp. Pin-AIST</td>
+<td class="numcol">8.838</td>
+<td class="numcol">2</td>
+<td class="numcol">226,287</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_045866255.1">GCF_045866255.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Ca.</i> Nardonella sp. Pin-AIST</td>
+<td class="numcol">8.838</td>
+<td class="numcol">2</td>
+<td class="numcol">226,299</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_004296515.1">GCF_004296515.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Ca.</i> Nardonella sp. NARSGI1</td>
+<td class="numcol">8.596</td>
+<td class="numcol">2</td>
+<td class="numcol">232,663</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_004296475.1">GCF_004296475.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Tumebacillus</i> <i>avium</i> strain AR23208</td>
+<td class="numcol">7.048</td>
+<td class="numcol">37</td>
+<td class="numcol">5,249,768</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_002162355.1">GCF_002162355.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Fructilactobacillus</i> <i>sanfranciscensis</i> strain UH009_14</td>
+<td class="numcol">6.837</td>
+<td class="numcol">9</td>
+<td class="numcol">1,316,327</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_965815465.1">GCF_965815465.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Fructilactobacillus</i> <i>sanfranciscensis</i> strain VUB-H036 M3</td>
+<td class="numcol">6.776</td>
+<td class="numcol">9</td>
+<td class="numcol">1,328,157</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_965286165.1">GCF_965286165.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Turicibacter</i> <i>faecis</i> strain St.80E1</td>
+<td class="numcol">6.756</td>
+<td class="numcol">16</td>
+<td class="numcol">2,368,189</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_059728495.1">GCF_059728495.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Fructilactobacillus</i> <i>sanfranciscensis</i> strain UH015_15</td>
+<td class="numcol">6.630</td>
+<td class="numcol">9</td>
+<td class="numcol">1,357,501</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_965286155.1">GCF_965286155.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Fructilactobacillus</i> <i>sanfranciscensis</i> strain UH002_13</td>
+<td class="numcol">6.599</td>
+<td class="numcol">9</td>
+<td class="numcol">1,363,798</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_965803135.1">GCF_965803135.1</a></td>
+</tr>
+<tr>
+<td colspan="6" class="subhead">Archaea</td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcus</i> <i>vannielii</i> strain SB</td>
+<td class="numcol">2.326</td>
+<td class="numcol">4</td>
+<td class="numcol">1,720,048</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000017165.1">GCF_000017165.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanosphaera</i> <i>stadtmanae</i> strain MGYG-HGUT-02164</td>
+<td class="numcol">2.263</td>
+<td class="numcol">4</td>
+<td class="numcol">1,767,403</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_902384015.1">GCF_902384015.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanosphaera</i> <i>stadtmanae</i> strain DSM 3091</td>
+<td class="numcol">2.263</td>
+<td class="numcol">4</td>
+<td class="numcol">1,767,403</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000012545.1">GCF_000012545.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcoides</i> sp. DA23</td>
+<td class="numcol">2.118</td>
+<td class="numcol">5</td>
+<td class="numcol">2,360,532</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_057593895.1">GCF_057593895.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcoides</i> <i>orientis</i> strain LMO-1</td>
+<td class="numcol">2.005</td>
+<td class="numcol">5</td>
+<td class="numcol">2,494,162</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_021184045.1">GCF_021184045.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcoides</i> <i>methylutens</i> strain Q3c</td>
+<td class="numcol">1.935</td>
+<td class="numcol">5</td>
+<td class="numcol">2,584,604</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_052657215.1">GCF_052657215.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanolobus</i> sp. ZRKC3</td>
+<td class="numcol">1.818</td>
+<td class="numcol">5</td>
+<td class="numcol">2,749,860</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_045291275.1">GCF_045291275.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcus</i> <i>maripaludis</i> strain S2</td>
+<td class="numcol">1.806</td>
+<td class="numcol">3</td>
+<td class="numcol">1,661,137</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_000011585.1">GCF_000011585.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanobrevibacter</i> <i>acididurans</i> strain DSM 15163</td>
+<td class="numcol">1.786</td>
+<td class="numcol">3</td>
+<td class="numcol">1,679,994</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_046197875.1">GCF_046197875.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Methanococcus</i> <i>maripaludis</i> strain DSM 2067</td>
+<td class="numcol">1.749</td>
+<td class="numcol">3</td>
+<td class="numcol">1,714,918</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_002945325.1">GCF_002945325.1</a></td>
+</tr>
+</tbody>
+</table>
+<p><sup>*</sup> 16S rRNA gene density is 16S rRNA gene copy number divided by genome size times 1 million base pairs, thus being the number of 16S rRNA genes per 1 megabase.</p>
+<div id="top-density-lowest" class="pad-anchor"></div>
+<table class="sum-table"><caption>Top-10 genomes with the lowest density of 16S rRNA genes
+</caption>
+<tbody>
+<tr><th class="alnleft">Organism</th><th class="numcol">16S rRNA gene<br />density</th><th class="numcol">16S rRNA gene<br />copy number</th><th class="numcol">Genome size</th><th class="alnleft">Assembly<br>accession</th></tr>
+<tr>
+<td colspan="6" class="subhead">Bacteria</td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Streptomyces</i> <i>chartreusis</i> strain NA02069</td>
+<td class="numcol">0.089</td>
+<td class="numcol">1</td>
+<td class="numcol">11,234,141</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_013375055.1">GCF_013375055.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>septentrionale</i> strain 2S1</td>
+<td class="numcol">0.090</td>
+<td class="numcol">1</td>
+<td class="numcol">11,093,179</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_011516625.5">GCF_011516625.5</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> sp. 186</td>
+<td class="numcol">0.093</td>
+<td class="numcol">1</td>
+<td class="numcol">10,772,313</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_023101685.1">GCF_023101685.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>septentrionale</i> strain 162S2</td>
+<td class="numcol">0.094</td>
+<td class="numcol">1</td>
+<td class="numcol">10,679,141</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_013373785.3">GCF_013373785.3</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>niftali</i> strain 19AcNV335.1.1</td>
+<td class="numcol">0.095</td>
+<td class="numcol">1</td>
+<td class="numcol">10,553,548</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_062066483.1">GCF_062066483.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>barranii</i> strain RCAM_LP2</td>
+<td class="numcol">0.095</td>
+<td class="numcol">1</td>
+<td class="numcol">10,493,007</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_056148815.1">GCF_056148815.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>septentrionale</i> strain 1S1</td>
+<td class="numcol">0.096</td>
+<td class="numcol">1</td>
+<td class="numcol">10,410,654</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_011516645.4">GCF_011516645.4</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>elkanii</i> strain USDA 31-Be</td>
+<td class="numcol">0.097</td>
+<td class="numcol">1</td>
+<td class="numcol">10,320,385</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_030585125.1">GCF_030585125.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> <i>niftali</i> strain 19AcNV335.2.1</td>
+<td class="numcol">0.097</td>
+<td class="numcol">1</td>
+<td class="numcol">10,259,673</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_062066482.1">GCF_062066482.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Bradyrhizobium</i> sp. CB82</td>
+<td class="numcol">0.099</td>
+<td class="numcol">1</td>
+<td class="numcol">10,142,525</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_029714405.1">GCF_029714405.1</a></td>
+</tr>
+<tr>
+<td colspan="6" class="subhead">Archaea</td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Salinirubellus</i> <i>litoreus</i> strain SYNS196</td>
+<td class="numcol">0.188</td>
+<td class="numcol">1</td>
+<td class="numcol">5,327,573</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_037335815.1">GCF_037335815.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Halosimplex</i> <i>aquaticum</i> strain XZYJT29</td>
+<td class="numcol">0.194</td>
+<td class="numcol">1</td>
+<td class="numcol">5,163,082</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_028747785.1">GCF_028747785.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Halocatena</i> <i>marina</i> strain RDMS1</td>
+<td class="numcol">0.197</td>
+<td class="numcol">1</td>
+<td class="numcol">5,086,474</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_026013925.1">GCF_026013925.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Halocatena</i> <i>marina</i> strain QDMS1</td>
+<td class="numcol">0.199</td>
+<td class="numcol">1</td>
+<td class="numcol">5,036,056</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_025947005.1">GCF_025947005.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Halorientalis</i> <i>marina</i> strain GDY88</td>
+<td class="numcol">0.210</td>
+<td class="numcol">1</td>
+<td class="numcol">4,754,137</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_023028345.1">GCF_023028345.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Haloglomus</i> <i>litoreum</i> strain DT116</td>
+<td class="numcol">0.213</td>
+<td class="numcol">1</td>
+<td class="numcol">4,695,480</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_029338515.1">GCF_029338515.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Halomarina</i> <i>pelagica</i> strain BND7</td>
+<td class="numcol">0.217</td>
+<td class="numcol">1</td>
+<td class="numcol">4,601,757</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_024228315.1">GCF_024228315.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Haloarchaeobius</i> <i>amylolyticus</i> strain JCM 18642</td>
+<td class="numcol">0.218</td>
+<td class="numcol">1</td>
+<td class="numcol">4,580,333</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_055396915.1">GCF_055396915.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Promethearchaeum</i> <i>syntrophicum</i> strain MK-D3</td>
+<td class="numcol">0.224</td>
+<td class="numcol">1</td>
+<td class="numcol">4,455,145</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_059705005.2">GCF_059705005.2</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Haloglomus</i> <i>halophilum</i> strain ZY41</td>
+<td class="numcol">0.225</td>
+<td class="numcol">1</td>
+<td class="numcol">4,445,689</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_024298885.1">GCF_024298885.1</a></td>
+</tr>
+</tbody>
+</table>
 <div id="top-var" class="pad-anchor"></div>
 <table class="sum-table"><caption>Top-10 genomes with the highest intragenomic variability of 16S rRNA genes
 </caption>
@@ -1054,7 +1387,15 @@
 <td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_009762385.1">GCF_009762385.1</a></td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Listeria</i> <i>monocytogenes</i><br />strain 10-092876-1155 LM6</td>
+<td><i>Enterococcus</i> <i>faecium</i> strain 520</td>
+<td class="numcol">384.08</td>
+<td class="numcol">0.24</td>
+<td class="numcol">394</td>
+<td class="numcol">6</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_053323675.1">GCF_053323675.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Listeria</i> <i>monocytogenes</i> strain 10-092876-1155 LM6</td>
 <td class="numcol">357.10</td>
 <td class="numcol">0.20</td>
 <td class="numcol">370</td>
@@ -1076,6 +1417,14 @@
 <td class="numcol">308</td>
 <td class="numcol">3</td>
 <td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_021497965.1">GCF_021497965.1</a></td>
+</tr>
+<tr class="sumtab-row">
+<td><i>Idiomarina</i> <i>baltica</i> strain D18</td>
+<td class="numcol">261.34</td>
+<td class="numcol">0.17</td>
+<td class="numcol">362</td>
+<td class="numcol">5</td>
+<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_057624915.1">GCF_057624915.1</a></td>
 </tr>
 <tr class="sumtab-row">
 <td><i>Cupriavidus</i> <i>oxalaticus</i> strain USM2A2</td>
@@ -1101,27 +1450,11 @@
 <td class="numcol">6</td>
 <td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_036345135.1">GCF_036345135.1</a></td>
 </tr>
-<tr class="sumtab-row">
-<td><i>Caminibacter</i> <i>mediatlanticus</i> strain TB-2</td>
-<td class="numcol">228.78</td>
-<td class="numcol">0.15</td>
-<td class="numcol">282</td>
-<td class="numcol">4</td>
-<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_005843985.1">GCF_005843985.1</a></td>
-</tr>
-<tr class="sumtab-row">
-<td><i>Sporomusa</i> <i>termitida</i> strain DSM 4440</td>
-<td class="numcol">226.25</td>
-<td class="numcol">0.13</td>
-<td class="numcol">247</td>
-<td class="numcol">12</td>
-<td><a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_007641255.1">GCF_007641255.1</a></td>
-</tr>
 <tr>
 <td colspan="6" class="subhead">Archaea</td>
 </tr>
 <tr class="sumtab-row">
-<td><i>Halomicrobium</i> sp. ZPS1 <sup>**</sup></td>
+<td><i>Halomicrobium</i> <i>mukohataei</i> strain ZPS1 <sup>**</sup></td>
 <td class="numcol">137.00</td>
 <td class="numcol">0.09</td>
 <td class="numcol">137</td>
@@ -1269,123 +1602,123 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Pseudomonadota</i></td>
-  <td class="numcol">30,360</td>
+  <td class="numcol">37,031</td>
   
-  <td class="numcol">99.48</td>
+  <td class="numcol">99.57</td>
   
-  <td class="numcol">99.29</td>
+  <td class="numcol">99.43</td>
   
-  <td class="numcol">99.46</td>
+  <td class="numcol">99.56</td>
   
-  <td class="numcol">99.81</td>
-  
-  <td class="numcol">83.73</td>
-  
-  <td class="numcol">99.77</td>
+  <td class="numcol">99.84</td>
   
   <td class="numcol">83.91</td>
   
-  <td class="numcol">87.54</td>
+  <td class="numcol">99.81</td>
   
-  <td class="numcol">87.21</td>
+  <td class="numcol">84.05</td>
   
-  <td class="numcol">93.65</td>
+  <td class="numcol">87.19</td>
   
-  <td class="numcol">92.73</td>
+  <td class="numcol">86.78</td>
   
-  <td class="numcol">96.41</td>
+  <td class="numcol">93.52</td>
+  
+  <td class="numcol">92.70</td>
+  
+  <td class="numcol">96.78</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Bacillota</i></td>
-  <td class="numcol">12,745</td>
-  
-  <td class="numcol">99.86</td>
+  <td class="numcol">15,614</td>
   
   <td class="numcol">99.78</td>
   
-  <td class="numcol">99.83</td>
+  <td class="numcol">99.72</td>
   
-  <td class="numcol">99.95</td>
+  <td class="numcol">99.76</td>
   
-  <td class="numcol">95.26</td>
+  <td class="numcol">99.87</td>
   
-  <td class="numcol">99.98</td>
+  <td class="numcol">95.11</td>
   
-  <td class="numcol">95.14</td>
+  <td class="numcol">99.88</td>
   
-  <td class="numcol">99.49</td>
+  <td class="numcol">95.00</td>
   
-  <td class="numcol">98.12</td>
+  <td class="numcol">99.26</td>
   
-  <td class="numcol">97.48</td>
+  <td class="numcol">97.74</td>
   
-  <td class="numcol">98.65</td>
+  <td class="numcol">97.09</td>
   
-  <td class="numcol">99.41</td>
+  <td class="numcol">98.38</td>
+  
+  <td class="numcol">99.17</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Actinomycetota</i></td>
-  <td class="numcol">5,676</td>
+  <td class="numcol">6,649</td>
   
   <td class="numcol">99.91</td>
   
-  <td class="numcol">99.12</td>
+  <td class="numcol">99.14</td>
   
-  <td class="numcol">99.75</td>
+  <td class="numcol">99.77</td>
   
-  <td class="numcol">94.57</td>
+  <td class="numcol">93.68</td>
   
-  <td class="numcol">64.64</td>
+  <td class="numcol">60.78</td>
   
-  <td class="numcol">94.33</td>
+  <td class="numcol">93.49</td>
   
-  <td class="numcol">64.39</td>
+  <td class="numcol">60.58</td>
   
-  <td class="numcol">97.13</td>
+  <td class="numcol">96.68</td>
   
   <td class="numcol">99.79</td>
   
-  <td class="numcol">99.86</td>
+  <td class="numcol">99.83</td>
   
-  <td class="numcol">99.86</td>
+  <td class="numcol">99.83</td>
   
-  <td class="numcol">97.18</td>
+  <td class="numcol">97.41</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Bacteroidota</i></td>
-  <td class="numcol">1,888</td>
+  <td class="numcol">2,266</td>
   
-  <td class="numcol">96.93</td>
+  <td class="numcol">98.32</td>
   
-  <td class="numcol">96.61</td>
+  <td class="numcol">98.37</td>
   
-  <td class="numcol">96.93</td>
+  <td class="numcol">98.46</td>
   
-  <td class="numcol">99.89</td>
+  <td class="numcol">99.91</td>
   
-  <td class="numcol">64.46</td>
+  <td class="numcol">59.84</td>
   
-  <td class="numcol">99.36</td>
+  <td class="numcol">99.69</td>
   
-  <td class="numcol">64.09</td>
+  <td class="numcol">59.71</td>
   
-  <td class="numcol">37.82</td>
+  <td class="numcol">35.57</td>
   
-  <td class="numcol">37.82</td>
+  <td class="numcol">35.44</td>
   
-  <td class="numcol">92.27</td>
+  <td class="numcol">93.95</td>
   
-  <td class="numcol">92.37</td>
+  <td class="numcol">94.92</td>
   
-  <td class="numcol">96.03</td>
+  <td class="numcol">97.79</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Campylobacterota</i></td>
-  <td class="numcol">1,378</td>
+  <td class="numcol">1,534</td>
   
   <td class="numcol">100.00</td>
   
@@ -1403,134 +1736,134 @@
   
   <td class="numcol">99.93</td>
   
-  <td class="numcol">99.49</td>
+  <td class="numcol">99.61</td>
   
-  <td class="numcol">99.49</td>
+  <td class="numcol">99.61</td>
   
-  <td class="numcol">99.56</td>
+  <td class="numcol">99.61</td>
   
-  <td class="numcol">99.42</td>
+  <td class="numcol">99.48</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Mycoplasmatota</i></td>
-  <td class="numcol">875</td>
+  <td class="numcol">977</td>
   
-  <td class="numcol">90.63</td>
+  <td class="numcol">91.40</td>
   
-  <td class="numcol">84.91</td>
+  <td class="numcol">85.77</td>
   
-  <td class="numcol">74.40</td>
+  <td class="numcol">73.69</td>
   
-  <td class="numcol">99.09</td>
+  <td class="numcol">99.18</td>
   
-  <td class="numcol">91.77</td>
+  <td class="numcol">92.53</td>
   
-  <td class="numcol">99.20</td>
+  <td class="numcol">99.28</td>
   
-  <td class="numcol">92.11</td>
+  <td class="numcol">92.84</td>
   
-  <td class="numcol">72.57</td>
+  <td class="numcol">74.82</td>
   
-  <td class="numcol">49.49</td>
+  <td class="numcol">50.67</td>
   
-  <td class="numcol">45.26</td>
+  <td class="numcol">46.98</td>
   
-  <td class="numcol">78.97</td>
+  <td class="numcol">78.20</td>
   
-  <td class="numcol">0.69</td>
+  <td class="numcol">0.61</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Spirochaetota</i></td>
-  <td class="numcol">445</td>
+  <td class="numcol">459</td>
   
-  <td class="numcol">55.73</td>
+  <td class="numcol">59.48</td>
   
-  <td class="numcol">55.96</td>
+  <td class="numcol">59.69</td>
   
-  <td class="numcol">56.18</td>
+  <td class="numcol">59.91</td>
   
-  <td class="numcol">93.48</td>
+  <td class="numcol">92.81</td>
+  
+  <td class="numcol">99.56</td>
+  
+  <td class="numcol">92.81</td>
+  
+  <td class="numcol">99.56</td>
   
   <td class="numcol">99.78</td>
   
-  <td class="numcol">93.48</td>
+  <td class="numcol">71.24</td>
   
-  <td class="numcol">99.78</td>
+  <td class="numcol">71.24</td>
   
-  <td class="numcol">99.78</td>
+  <td class="numcol">88.45</td>
   
-  <td class="numcol">73.71</td>
-  
-  <td class="numcol">73.71</td>
-  
-  <td class="numcol">89.44</td>
-  
-  <td class="numcol">43.82</td>
+  <td class="numcol">46.41</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Cyanobacteriota</i></td>
-  <td class="numcol">402</td>
+  <td class="numcol">451</td>
   
-  <td class="numcol">99.75</td>
+  <td class="numcol">99.33</td>
   
-  <td class="numcol">99.75</td>
+  <td class="numcol">99.33</td>
   
-  <td class="numcol">99.75</td>
+  <td class="numcol">99.33</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">99.56</td>
   
-  <td class="numcol">3.98</td>
+  <td class="numcol">3.77</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">99.56</td>
   
-  <td class="numcol">3.98</td>
+  <td class="numcol">3.77</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">99.56</td>
   
-  <td class="numcol">1.49</td>
+  <td class="numcol">1.33</td>
   
-  <td class="numcol">1.49</td>
+  <td class="numcol">1.33</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">99.56</td>
   
-  <td class="numcol">99.75</td>
+  <td class="numcol">99.33</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Fusobacteriota</i></td>
-  <td class="numcol">254</td>
+  <td class="numcol">298</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">98.82</td>
+  <td class="numcol">98.99</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">0.34</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Chlamydiota</i></td>
-  <td class="numcol">241</td>
+  <td class="numcol">261</td>
   
   <td class="numcol">0.00</td>
   
@@ -1554,70 +1887,12 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">94.61</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Thermodesulfobacteriota</i></td>
-  <td class="numcol">181</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">99.45</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">37.57</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">37.57</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">96.13</td>
-  
-  <td class="numcol">92.27</td>
-  
-  <td class="numcol">96.13</td>
-  
-  <td class="numcol">98.90</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Verrucomicrobiota</i></td>
-  <td class="numcol">144</td>
-  
-  <td class="numcol">99.31</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">99.31</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">13.19</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">13.19</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">1.39</td>
-  
-  <td class="numcol">1.39</td>
-  
-  <td class="numcol">98.61</td>
-  
-  <td class="numcol">98.61</td>
+  <td class="numcol">94.64</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Myxococcota</i></td>
-  <td class="numcol">124</td>
+  <td class="numcol">187</td>
   
   <td class="numcol">100.00</td>
   
@@ -1627,11 +1902,11 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">98.93</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">98.93</td>
   
   <td class="numcol">100.00</td>
   
@@ -1645,8 +1920,66 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Thermodesulfobacteriota</i></td>
+  <td class="numcol">176</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">99.43</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">39.20</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">39.20</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">95.45</td>
+  
+  <td class="numcol">92.05</td>
+  
+  <td class="numcol">96.59</td>
+  
+  <td class="numcol">98.86</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Verrucomicrobiota</i></td>
+  <td class="numcol">166</td>
+  
+  <td class="numcol">99.40</td>
+  
+  <td class="numcol">0.60</td>
+  
+  <td class="numcol">99.40</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">12.65</td>
+  
+  <td class="numcol">99.40</td>
+  
+  <td class="numcol">12.65</td>
+  
+  <td class="numcol">99.40</td>
+  
+  <td class="numcol">1.81</td>
+  
+  <td class="numcol">1.81</td>
+  
+  <td class="numcol">98.80</td>
+  
+  <td class="numcol">98.80</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Deinococcota</i></td>
-  <td class="numcol">101</td>
+  <td class="numcol">118</td>
   
   <td class="numcol">100.00</td>
   
@@ -1656,11 +1989,11 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">98.02</td>
+  <td class="numcol">97.46</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">98.02</td>
+  <td class="numcol">97.46</td>
   
   <td class="numcol">100.00</td>
   
@@ -1668,28 +2001,28 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">53.47</td>
+  <td class="numcol">53.39</td>
   
   <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Planctomycetota</i></td>
-  <td class="numcol">87</td>
+  <td class="numcol">106</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">26.44</td>
+  <td class="numcol">21.70</td>
+  
+  <td class="numcol">99.06</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">60.92</td>
+  <td class="numcol">55.66</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">60.92</td>
+  <td class="numcol">55.66</td>
   
   <td class="numcol">0.00</td>
   
@@ -1697,57 +2030,57 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">2.30</td>
+  <td class="numcol">1.89</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Chloroflexota</i></td>
-  <td class="numcol">55</td>
+  <td class="numcol">57</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">92.73</td>
+  <td class="numcol">92.98</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">43.64</td>
+  <td class="numcol">43.86</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">94.55</td>
+  <td class="numcol">94.74</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">90.91</td>
+  <td class="numcol">91.23</td>
   
-  <td class="numcol">12.73</td>
+  <td class="numcol">12.28</td>
   
-  <td class="numcol">12.73</td>
+  <td class="numcol">12.28</td>
   
-  <td class="numcol">94.55</td>
+  <td class="numcol">94.74</td>
   
-  <td class="numcol">27.27</td>
+  <td class="numcol">24.56</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermotogota</i></td>
-  <td class="numcol">54</td>
+  <td class="numcol">56</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">98.15</td>
+  <td class="numcol">98.21</td>
   
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">9.26</td>
+  <td class="numcol">8.93</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">9.26</td>
+  <td class="numcol">8.93</td>
   
   <td class="numcol">100.00</td>
   
@@ -1757,12 +2090,12 @@
   
   <td class="numcol">50.00</td>
   
-  <td class="numcol">98.15</td>
+  <td class="numcol">98.21</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Bdellovibrionota</i></td>
-  <td class="numcol">49</td>
+  <td class="numcol">52</td>
   
   <td class="numcol">100.00</td>
   
@@ -1772,11 +2105,11 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">77.55</td>
+  <td class="numcol">75.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">77.55</td>
+  <td class="numcol">75.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -1791,15 +2124,13 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Acidobacteriota</i></td>
-  <td class="numcol">48</td>
+  <td class="numcol">51</td>
   
-  <td class="numcol">97.92</td>
+  <td class="numcol">98.04</td>
   
-  <td class="numcol">97.92</td>
+  <td class="numcol">98.04</td>
   
-  <td class="numcol">97.92</td>
-  
-  <td class="numcol">100.00</td>
+  <td class="numcol">98.04</td>
   
   <td class="numcol">100.00</td>
   
@@ -1809,18 +2140,20 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">75.00</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">56.25</td>
+  <td class="numcol">76.47</td>
   
-  <td class="numcol">81.25</td>
+  <td class="numcol">56.86</td>
+  
+  <td class="numcol">80.39</td>
   
   <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Nitrospirota</i></td>
-  <td class="numcol">25</td>
+  <td class="numcol">27</td>
   
   <td class="numcol">100.00</td>
   
@@ -1830,40 +2163,40 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">84.00</td>
+  <td class="numcol">77.78</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">84.00</td>
+  <td class="numcol">77.78</td>
   
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">84.00</td>
+  <td class="numcol">81.48</td>
   
-  <td class="numcol">84.00</td>
+  <td class="numcol">81.48</td>
   
   <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Aquificota</i></td>
-  <td class="numcol">22</td>
+  <td class="numcol">21</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">22.73</td>
+  <td class="numcol">23.81</td>
   
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">22.73</td>
+  <td class="numcol">23.81</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">22.73</td>
+  <td class="numcol">23.81</td>
   
   <td class="numcol">100.00</td>
   
@@ -1873,20 +2206,18 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">22.73</td>
+  <td class="numcol">23.81</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Rhodothermota</i></td>
-  <td class="numcol">19</td>
+  <td class="numcol">18</td>
   
-  <td class="numcol">42.11</td>
+  <td class="numcol">38.89</td>
   
-  <td class="numcol">42.11</td>
+  <td class="numcol">38.89</td>
   
-  <td class="numcol">42.11</td>
-  
-  <td class="numcol">100.00</td>
+  <td class="numcol">38.89</td>
   
   <td class="numcol">100.00</td>
   
@@ -1894,9 +2225,11 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">84.21</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">84.21</td>
+  <td class="numcol">88.89</td>
+  
+  <td class="numcol">88.89</td>
   
   <td class="numcol">100.00</td>
   
@@ -1907,7 +2240,7 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Chlorobiota</i></td>
-  <td class="numcol">15</td>
+  <td class="numcol">17</td>
   
   <td class="numcol">100.00</td>
   
@@ -1927,69 +2260,11 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">93.33</td>
+  <td class="numcol">94.12</td>
   
-  <td class="numcol">86.67</td>
+  <td class="numcol">88.24</td>
   
-  <td class="numcol">6.67</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ca.</i> Saccharimonadota</td>
-  <td class="numcol">14</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">14.29</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Gemmatimonadota</i></td>
-  <td class="numcol">13</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
+  <td class="numcol">5.88</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -2022,8 +2297,95 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Minisyncoccota</i></td>
+  <td class="numcol">10</td>
+  
+  <td class="numcol">90.00</td>
+  
+  <td class="numcol">90.00</td>
+  
+  <td class="numcol">90.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">10.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">90.00</td>
+  
+  <td class="numcol">80.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Gemmatimonadota</i></td>
+  <td class="numcol">8</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Dictyoglomota</i></td>
+  <td class="numcol">7</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Deferribacterota</i></td>
-  <td class="numcol">6</td>
+  <td class="numcol">7</td>
   
   <td class="numcol">100.00</td>
   
@@ -2051,28 +2413,28 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Elusimicrobiota</i></td>
-  <td class="numcol">6</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">66.67</td>
+  <td><i>Ca.</i> Saccharimonadota</td>
+  <td class="numcol">5</td>
   
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">20.00</td>
+  
+  <td class="numcol">20.00</td>
+  
+  <td class="numcol">20.00</td>
+  
+  <td class="numcol">20.00</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
-  
   <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">50.00</td>
-  
-  <td class="numcol">50.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2109,18 +2471,47 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Elusimicrobiota</i></td>
+  <td class="numcol">5</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">80.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">40.00</td>
+  
+  <td class="numcol">40.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Armatimonadota</i></td>
-  <td class="numcol">3</td>
+  <td class="numcol">4</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">33.33</td>
+  <td class="numcol">25.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">66.67</td>
+  <td class="numcol">75.00</td>
   
-  <td class="numcol">66.67</td>
+  <td class="numcol">75.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2167,8 +2558,14 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Balneolota</i></td>
-  <td class="numcol">3</td>
+  <td><i>Zhurongbacterota</i></td>
+  <td class="numcol">2</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2180,48 +2577,13 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ignavibacteriota</i></td>
-  <td class="numcol">3</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -2254,7 +2616,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Thermomicrobiota</i></td>
+  <td><i>Kiritimatiellota</i></td>
   <td class="numcol">2</td>
   
   <td class="numcol">100.00</td>
@@ -2265,27 +2627,6 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">50.00</td>
-  
-  <td class="numcol">50.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Dictyoglomota</i></td>
-  <td class="numcol">2</td>
-  
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
@@ -2296,19 +2637,11 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
-  
   <td class="numcol">0.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
   <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -2341,7 +2674,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Kiritimatiellota</i></td>
+  <td><i>Ignavibacteriota</i></td>
   <td class="numcol">2</td>
   
   <td class="numcol">100.00</td>
@@ -2360,9 +2693,9 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2399,6 +2732,151 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Thermomicrobiota</i></td>
+  <td class="numcol">2</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">50.00</td>
+  
+  <td class="numcol">50.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Fidelibacterota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Thermosulfidibacterota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Calditrichota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ca.</i> Latescibacterota</td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Ca.</i> Cloacimonadota</td>
   <td class="numcol">1</td>
   
@@ -2428,19 +2906,11 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Ca.</i> Fervidibacterota</td>
+  <td><i>Abditibacteriota</i></td>
   <td class="numcol">1</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
@@ -2449,7 +2919,15 @@
   
   <td class="numcol">0.00</td>
   
+  <td class="numcol">100.00</td>
+  
   <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2457,21 +2935,9 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Ca.</i> Absconditibacteriota</td>
+  <td><i>Coprothermobacterota</i></td>
   <td class="numcol">1</td>
   
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
@@ -2480,13 +2946,25 @@
   
   <td class="numcol">100.00</td>
   
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
   <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Calditrichota</i></td>
+  <td><i>Balneolota</i></td>
   <td class="numcol">1</td>
   
   <td class="numcol">100.00</td>
@@ -2544,6 +3022,35 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Nitrospinota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Ca.</i> Bipolaricaulota</td>
   <td class="numcol">1</td>
   
@@ -2573,11 +3080,19 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Ca.</i> Omnitrophota</td>
+  <td><i>Ca.</i> Fervidibacterota</td>
   <td class="numcol">1</td>
   
   <td class="numcol">100.00</td>
   
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
@@ -2586,15 +3101,7 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
-  
   <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
@@ -2602,15 +3109,9 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Zhurongbacterota</i></td>
+  <td><i>Caldifarciminota</i></td>
   <td class="numcol">1</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
@@ -2619,15 +3120,21 @@
   
   <td class="numcol">100.00</td>
   
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
   <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -2660,94 +3167,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Thermosulfidibacterota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Nitrospinota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Minisyncoccota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Fidelibacterota</i></td>
+  <td><i>Ca.</i> Omnitrophota</td>
   <td class="numcol">1</td>
   
   <td class="numcol">100.00</td>
@@ -2773,35 +3193,6 @@
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Coprothermobacterota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
   
 </tr>
 </tbody>
@@ -2866,73 +3257,73 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Methanobacteriota</i></td>
-  <td class="numcol">504</td>
+  <td class="numcol">527</td>
   
-  <td class="numcol">88.69</td>
+  <td class="numcol">89.56</td>
   
-  <td class="numcol">85.71</td>
+  <td class="numcol">86.34</td>
   
-  <td class="numcol">88.89</td>
+  <td class="numcol">89.75</td>
   
-  <td class="numcol">88.69</td>
+  <td class="numcol">89.56</td>
   
-  <td class="numcol">51.19</td>
+  <td class="numcol">50.28</td>
   
-  <td class="numcol">50.20</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">99.40</td>
+  <td class="numcol">49.53</td>
   
   <td class="numcol">100.00</td>
   
+  <td class="numcol">98.86</td>
+  
+  <td class="numcol">99.81</td>
+  
   <td class="numcol">100.00</td>
   
-  <td class="numcol">99.60</td>
+  <td class="numcol">99.62</td>
   
-  <td class="numcol">89.88</td>
+  <td class="numcol">90.51</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermoproteota</i></td>
-  <td class="numcol">121</td>
+  <td class="numcol">132</td>
   
-  <td class="numcol">96.69</td>
+  <td class="numcol">96.97</td>
   
-  <td class="numcol">98.35</td>
-  
-  <td class="numcol">100.00</td>
+  <td class="numcol">98.48</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">71.90</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">96.69</td>
+  <td class="numcol">72.73</td>
   
-  <td class="numcol">99.17</td>
+  <td class="numcol">96.97</td>
   
-  <td class="numcol">68.60</td>
+  <td class="numcol">99.24</td>
   
-  <td class="numcol">91.74</td>
+  <td class="numcol">68.94</td>
+  
+  <td class="numcol">91.67</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">99.17</td>
+  <td class="numcol">99.24</td>
   
-  <td class="numcol">98.35</td>
+  <td class="numcol">98.48</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Nitrososphaerota</i></td>
-  <td class="numcol">33</td>
+  <td class="numcol">30</td>
   
-  <td class="numcol">96.97</td>
+  <td class="numcol">96.67</td>
   
-  <td class="numcol">96.97</td>
+  <td class="numcol">96.67</td>
   
-  <td class="numcol">96.97</td>
+  <td class="numcol">96.67</td>
   
-  <td class="numcol">96.97</td>
+  <td class="numcol">96.67</td>
   
   <td class="numcol">100.00</td>
   
@@ -2953,31 +3344,60 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermoplasmatota</i></td>
-  <td class="numcol">20</td>
+  <td class="numcol">18</td>
   
-  <td class="numcol">85.00</td>
+  <td class="numcol">83.33</td>
   
-  <td class="numcol">70.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">40.00</td>
-  
-  <td class="numcol">40.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">65.00</td>
-  
-  <td class="numcol">85.00</td>
+  <td class="numcol">66.67</td>
   
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">55.00</td>
+  <td class="numcol">50.00</td>
+  
+  <td class="numcol">50.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">72.22</td>
+  
+  <td class="numcol">83.33</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">66.67</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Promethearchaeota</i></td>
+  <td class="numcol">5</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -3007,35 +3427,6 @@
   <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Promethearchaeota</i></td>
-  <td class="numcol">3</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
   
 </tr>
 <tr class="sumtab-row">
@@ -3162,15 +3553,15 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Pseudomonadota</i></td>
-  <td class="numcol">30,360</td>
+  <td class="numcol">37,031</td>
   
-  <td class="numcol">1.17</td>
+  <td class="numcol">1.12</td>
   
   <td class="numcol">0.02</td>
   
-  <td class="numcol">0.50</td>
+  <td class="numcol">0.47</td>
   
-  <td class="numcol">0.56</td>
+  <td class="numcol">0.52</td>
   
   <td class="numcol">0.00</td>
   
@@ -3182,103 +3573,103 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">99.77</td>
+  <td class="numcol">99.81</td>
   
-  <td class="numcol">28.16</td>
+  <td class="numcol">28.03</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Bacillota</i></td>
-  <td class="numcol">12,745</td>
+  <td class="numcol">15,614</td>
   
-  <td class="numcol">2.39</td>
+  <td class="numcol">2.24</td>
   
-  <td class="numcol">0.06</td>
+  <td class="numcol">0.05</td>
   
-  <td class="numcol">0.13</td>
+  <td class="numcol">0.12</td>
   
-  <td class="numcol">1.37</td>
-  
-  <td class="numcol">0.02</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.06</td>
+  <td class="numcol">1.26</td>
   
   <td class="numcol">0.01</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">99.98</td>
+  <td class="numcol">0.07</td>
   
-  <td class="numcol">98.39</td>
+  <td class="numcol">0.01</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">99.88</td>
+  
+  <td class="numcol">98.03</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Actinomycetota</i></td>
-  <td class="numcol">5,676</td>
+  <td class="numcol">6,649</td>
   
-  <td class="numcol">0.97</td>
+  <td class="numcol">0.96</td>
   
-  <td class="numcol">0.21</td>
+  <td class="numcol">0.20</td>
   
-  <td class="numcol">0.79</td>
+  <td class="numcol">0.86</td>
   
-  <td class="numcol">1.22</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.04</td>
+  <td class="numcol">1.26</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">94.33</td>
+  <td class="numcol">0.03</td>
   
-  <td class="numcol">87.97</td>
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">93.49</td>
+  
+  <td class="numcol">85.05</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Bacteroidota</i></td>
-  <td class="numcol">1,888</td>
+  <td class="numcol">2,266</td>
   
-  <td class="numcol">1.85</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">1.80</td>
-  
-  <td class="numcol">1.91</td>
+  <td class="numcol">2.16</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">2.07</td>
   
-  <td class="numcol">0.16</td>
+  <td class="numcol">2.16</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">99.36</td>
+  <td class="numcol">0.13</td>
   
-  <td class="numcol">99.26</td>
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">99.69</td>
+  
+  <td class="numcol">99.56</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Campylobacterota</i></td>
-  <td class="numcol">1,378</td>
+  <td class="numcol">1,534</td>
   
   <td class="numcol">0.00</td>
   
@@ -3300,18 +3691,16 @@
   
   <td class="numcol">99.93</td>
   
-  <td class="numcol">0.15</td>
+  <td class="numcol">0.13</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Mycoplasmatota</i></td>
-  <td class="numcol">875</td>
+  <td class="numcol">977</td>
   
-  <td class="numcol">1.71</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">1.74</td>
   
   <td class="numcol">0.00</td>
   
@@ -3327,20 +3716,20 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">99.20</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">80.57</td>
+  <td class="numcol">99.28</td>
+  
+  <td class="numcol">79.32</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Spirochaetota</i></td>
-  <td class="numcol">445</td>
+  <td class="numcol">459</td>
   
-  <td class="numcol">0.45</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">0.44</td>
   
   <td class="numcol">0.00</td>
   
@@ -3356,28 +3745,26 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">93.48</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">93.71</td>
+  <td class="numcol">92.81</td>
+  
+  <td class="numcol">92.81</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Cyanobacteriota</i></td>
-  <td class="numcol">402</td>
+  <td class="numcol">451</td>
   
-  <td class="numcol">2.99</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.25</td>
-  
-  <td class="numcol">0.25</td>
+  <td class="numcol">2.66</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">0.22</td>
+  
+  <td class="numcol">0.22</td>
   
   <td class="numcol">0.00</td>
   
@@ -3385,20 +3772,22 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">99.56</td>
+  
+  <td class="numcol">99.56</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Fusobacteriota</i></td>
-  <td class="numcol">254</td>
+  <td class="numcol">298</td>
   
-  <td class="numcol">0.79</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">1.01</td>
   
   <td class="numcol">0.00</td>
   
@@ -3414,20 +3803,20 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">0.00</td>
   
-  <td class="numcol">99.61</td>
+  <td class="numcol">99.66</td>
+  
+  <td class="numcol">99.66</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Chlamydiota</i></td>
-  <td class="numcol">241</td>
+  <td class="numcol">261</td>
   
-  <td class="numcol">1.66</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">1.53</td>
   
   <td class="numcol">0.00</td>
   
@@ -3446,21 +3835,52 @@
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Myxococcota</i></td>
+  <td class="numcol">187</td>
+  
+  <td class="numcol">21.93</td>
+  
+  <td class="numcol">3.21</td>
+  
+  <td class="numcol">2.67</td>
+  
+  <td class="numcol">2.67</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermodesulfobacteriota</i></td>
-  <td class="numcol">181</td>
+  <td class="numcol">176</td>
   
-  <td class="numcol">5.52</td>
+  <td class="numcol">5.68</td>
   
-  <td class="numcol">0.55</td>
+  <td class="numcol">0.57</td>
   
-  <td class="numcol">1.10</td>
+  <td class="numcol">1.14</td>
   
-  <td class="numcol">1.10</td>
+  <td class="numcol">1.14</td>
   
   <td class="numcol">0.00</td>
   
@@ -3474,18 +3894,16 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">66.85</td>
+  <td class="numcol">67.05</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Verrucomicrobiota</i></td>
-  <td class="numcol">144</td>
+  <td class="numcol">166</td>
   
-  <td class="numcol">6.25</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">6.02</td>
   
   <td class="numcol">0.00</td>
   
@@ -3501,47 +3919,20 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">10.42</td>
-  
-  <td class="numcol">0.69</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Myxococcota</i></td>
-  <td class="numcol">124</td>
-  
-  <td class="numcol">30.65</td>
-  
-  <td class="numcol">4.03</td>
-  
-  <td class="numcol">3.23</td>
-  
-  <td class="numcol">3.23</td>
-  
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">99.40</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">10.84</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">1.81</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Deinococcota</i></td>
-  <td class="numcol">101</td>
+  <td class="numcol">118</td>
   
-  <td class="numcol">37.62</td>
+  <td class="numcol">38.14</td>
   
   <td class="numcol">0.00</td>
   
@@ -3561,22 +3952,22 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">97.03</td>
+  <td class="numcol">96.61</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Planctomycetota</i></td>
-  <td class="numcol">87</td>
+  <td class="numcol">106</td>
   
-  <td class="numcol">2.30</td>
+  <td class="numcol">1.89</td>
   
-  <td class="numcol">1.15</td>
+  <td class="numcol">0.94</td>
   
-  <td class="numcol">1.15</td>
+  <td class="numcol">0.94</td>
   
-  <td class="numcol">1.15</td>
+  <td class="numcol">0.94</td>
   
   <td class="numcol">0.00</td>
   
@@ -3590,14 +3981,22 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">82.76</td>
+  <td class="numcol">81.13</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Chloroflexota</i></td>
-  <td class="numcol">55</td>
+  <td class="numcol">57</td>
+  
+  <td class="numcol">1.75</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">1.75</td>
   
   <td class="numcol">0.00</td>
   
@@ -3609,15 +4008,7 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">94.55</td>
+  <td class="numcol">94.74</td>
   
   <td class="numcol">100.00</td>
   
@@ -3626,21 +4017,21 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermotogota</i></td>
-  <td class="numcol">54</td>
+  <td class="numcol">56</td>
   
-  <td class="numcol">35.19</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">25.93</td>
-  
-  <td class="numcol">25.93</td>
+  <td class="numcol">35.71</td>
   
   <td class="numcol">0.00</td>
   
+  <td class="numcol">26.79</td>
+  
+  <td class="numcol">26.79</td>
+  
   <td class="numcol">0.00</td>
   
-  <td class="numcol">9.26</td>
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">10.71</td>
   
   <td class="numcol">0.00</td>
   
@@ -3655,7 +4046,15 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Bdellovibrionota</i></td>
-  <td class="numcol">49</td>
+  <td class="numcol">52</td>
+  
+  <td class="numcol">1.92</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">1.92</td>
+  
+  <td class="numcol">1.92</td>
   
   <td class="numcol">0.00</td>
   
@@ -3663,36 +4062,28 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">4.08</td>
+  <td class="numcol">3.85</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">26.53</td>
+  <td class="numcol">28.85</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Acidobacteriota</i></td>
-  <td class="numcol">48</td>
+  <td class="numcol">51</td>
   
-  <td class="numcol">12.50</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">9.80</td>
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">6.25</td>
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">3.92</td>
   
   <td class="numcol">0.00</td>
   
@@ -3713,15 +4104,15 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Nitrospirota</i></td>
-  <td class="numcol">25</td>
+  <td class="numcol">27</td>
   
-  <td class="numcol">4.00</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">7.41</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
+  
+  <td class="numcol">3.70</td>
   
   <td class="numcol">0.00</td>
   
@@ -3742,7 +4133,7 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Aquificota</i></td>
-  <td class="numcol">22</td>
+  <td class="numcol">21</td>
   
   <td class="numcol">0.00</td>
   
@@ -3764,14 +4155,14 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">77.27</td>
+  <td class="numcol">76.19</td>
   
-  <td class="numcol">45.45</td>
+  <td class="numcol">42.86</td>
   
 </tr>
 <tr class="sumtab-row">
   <td><i>Rhodothermota</i></td>
-  <td class="numcol">19</td>
+  <td class="numcol">18</td>
   
   <td class="numcol">0.00</td>
   
@@ -3800,7 +4191,7 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Chlorobiota</i></td>
-  <td class="numcol">15</td>
+  <td class="numcol">17</td>
   
   <td class="numcol">0.00</td>
   
@@ -3823,64 +4214,6 @@
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ca.</i> Saccharimonadota</td>
-  <td class="numcol">14</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">7.14</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Gemmatimonadota</i></td>
-  <td class="numcol">13</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">7.69</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
@@ -3915,8 +4248,66 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Deferribacterota</i></td>
-  <td class="numcol">6</td>
+  <td><i>Minisyncoccota</i></td>
+  <td class="numcol">10</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Gemmatimonadota</i></td>
+  <td class="numcol">8</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">12.50</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Dictyoglomota</i></td>
+  <td class="numcol">7</td>
   
   <td class="numcol">0.00</td>
   
@@ -3944,8 +4335,8 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Elusimicrobiota</i></td>
-  <td class="numcol">6</td>
+  <td><i>Deferribacterota</i></td>
+  <td class="numcol">7</td>
   
   <td class="numcol">0.00</td>
   
@@ -3968,6 +4359,35 @@
   <td class="numcol">100.00</td>
   
   <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ca.</i> Saccharimonadota</td>
+  <td class="numcol">5</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">20.00</td>
+  
+  <td class="numcol">20.00</td>
   
   <td class="numcol">0.00</td>
   
@@ -4002,8 +4422,8 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Armatimonadota</i></td>
-  <td class="numcol">3</td>
+  <td><i>Elusimicrobiota</i></td>
+  <td class="numcol">5</td>
   
   <td class="numcol">0.00</td>
   
@@ -4025,7 +4445,36 @@
   
   <td class="numcol">100.00</td>
   
-  <td class="numcol">33.33</td>
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Armatimonadota</i></td>
+  <td class="numcol">4</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">25.00</td>
   
   <td class="numcol">0.00</td>
   
@@ -4060,45 +4509,16 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Balneolota</i></td>
-  <td class="numcol">3</td>
+  <td><i>Zhurongbacterota</i></td>
+  <td class="numcol">2</td>
   
-  <td class="numcol">33.33</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
   
   <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ignavibacteriota</i></td>
-  <td class="numcol">3</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
   
   <td class="numcol">0.00</td>
   
@@ -4119,93 +4539,6 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Thermodesulfobiota</i></td>
-  <td class="numcol">2</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Thermomicrobiota</i></td>
-  <td class="numcol">2</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Dictyoglomota</i></td>
-  <td class="numcol">2</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Fibrobacterota</i></td>
   <td class="numcol">2</td>
   
   <td class="numcol">0.00</td>
@@ -4263,6 +4596,64 @@
   
 </tr>
 <tr class="sumtab-row">
+  <td><i>Fibrobacterota</i></td>
+  <td class="numcol">2</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ignavibacteriota</i></td>
+  <td class="numcol">2</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
   <td><i>Lentisphaerota</i></td>
   <td class="numcol">2</td>
   
@@ -4292,8 +4683,8 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Ca.</i> Cloacimonadota</td>
-  <td class="numcol">1</td>
+  <td><i>Thermomicrobiota</i></td>
+  <td class="numcol">2</td>
   
   <td class="numcol">0.00</td>
   
@@ -4321,210 +4712,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Ca.</i> Fervidibacterota</td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ca.</i> Absconditibacteriota</td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Calditrichota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Caldisericota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ca.</i> Bipolaricaulota</td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Ca.</i> Omnitrophota</td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Zhurongbacterota</i></td>
-  <td class="numcol">1</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">100.00</td>
-  
-  <td class="numcol">0.00</td>
-  
-</tr>
-<tr class="sumtab-row">
-  <td><i>Vulcanimicrobiota</i></td>
+  <td><i>Fidelibacterota</i></td>
   <td class="numcol">1</td>
   
   <td class="numcol">0.00</td>
@@ -4582,7 +4770,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Nitrospinota</i></td>
+  <td><i>Calditrichota</i></td>
   <td class="numcol">1</td>
   
   <td class="numcol">0.00</td>
@@ -4611,7 +4799,7 @@
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Minisyncoccota</i></td>
+  <td><i>Ca.</i> Latescibacterota</td>
   <td class="numcol">1</td>
   
   <td class="numcol">0.00</td>
@@ -4632,15 +4820,44 @@
   
   <td class="numcol">0.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
-  <td class="numcol">0.00</td>
+  <td class="numcol">100.00</td>
   
   <td class="numcol">0.00</td>
   
 </tr>
 <tr class="sumtab-row">
-  <td><i>Fidelibacterota</i></td>
+  <td><i>Ca.</i> Cloacimonadota</td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Abditibacteriota</i></td>
   <td class="numcol">1</td>
   
   <td class="numcol">0.00</td>
@@ -4670,6 +4887,238 @@
 </tr>
 <tr class="sumtab-row">
   <td><i>Coprothermobacterota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Balneolota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Caldisericota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Nitrospinota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ca.</i> Bipolaricaulota</td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ca.</i> Fervidibacterota</td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Caldifarciminota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Vulcanimicrobiota</i></td>
+  <td class="numcol">1</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">100.00</td>
+  
+  <td class="numcol">0.00</td>
+  
+</tr>
+<tr class="sumtab-row">
+  <td><i>Ca.</i> Omnitrophota</td>
   <td class="numcol">1</td>
   
   <td class="numcol">0.00</td>
@@ -4764,7 +5213,7 @@
   
   <tr class="sumtab-row">
     <td><i>Methanobacteriota</i></td>
-    <td class="numcol">504</td>
+    <td class="numcol">527</td>
     
     <td class="numcol">0.00</td>
     
@@ -4780,7 +5229,7 @@
     
     <td class="numcol">0.00</td>
     
-    <td class="numcol">81.75</td>
+    <td class="numcol">81.78</td>
     
     <td class="numcol">0.00</td>
     
@@ -4794,23 +5243,23 @@
   
   <tr class="sumtab-row">
     <td><i>Thermoproteota</i></td>
-    <td class="numcol">121</td>
+    <td class="numcol">132</td>
     
-    <td class="numcol">0.83</td>
-    
-    <td class="numcol">0.00</td>
+    <td class="numcol">0.76</td>
     
     <td class="numcol">0.00</td>
     
-    <td class="numcol">0.83</td>
+    <td class="numcol">0.00</td>
     
-    <td class="numcol">0.83</td>
+    <td class="numcol">0.76</td>
+    
+    <td class="numcol">0.76</td>
     
     <td class="numcol">100.00</td>
     
     <td class="numcol">0.00</td>
     
-    <td class="numcol">87.60</td>
+    <td class="numcol">87.88</td>
     
     <td class="numcol">0.00</td>
     
@@ -4824,7 +5273,7 @@
   
   <tr class="sumtab-row">
     <td><i>Nitrososphaerota</i></td>
-    <td class="numcol">33</td>
+    <td class="numcol">30</td>
     
     <td class="numcol">0.00</td>
     
@@ -4854,9 +5303,39 @@
   
   <tr class="sumtab-row">
     <td><i>Thermoplasmatota</i></td>
-    <td class="numcol">20</td>
+    <td class="numcol">18</td>
     
-    <td class="numcol">5.00</td>
+    <td class="numcol">5.56</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">100.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+    <td class="numcol">0.00</td>
+    
+  </tr>
+  
+  <tr class="sumtab-row">
+    <td><i>Promethearchaeota</i></td>
+    <td class="numcol">5</td>
+    
+    <td class="numcol">0.00</td>
     
     <td class="numcol">0.00</td>
     
@@ -4885,36 +5364,6 @@
   <tr class="sumtab-row">
     <td><i>Ca.</i> Nanohalarchaeota</td>
     <td class="numcol">4</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">100.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-    <td class="numcol">0.00</td>
-    
-  </tr>
-  
-  <tr class="sumtab-row">
-    <td><i>Promethearchaeota</i></td>
-    <td class="numcol">3</td>
     
     <td class="numcol">0.00</td>
     
@@ -5078,53 +5527,53 @@ The taxonomic names are separated and flanked by semicolons (<span class="samp-h
 <p>You can select specific sequences from fasta files using the <strong>Seqkit</strong> program (<a href="https://github.com/shenwei356/seqkit">GitHub repo</a>, <a href="https://bioinf.shenwei.me/seqkit/">documentation</a>). It is free, cross-platform, multifunctional and pretty fast and can process both gzipped and uncompressed fasta files. Programs <span class="samp">seqkit grep</span> and <span class="samp">seqkit seq</span> are useful for sequence selection.</p>
 <div id="select-by-header" class="pad-anchor"></div>
 <h4>Search sequences by header</h4>
-<p>Given the downloaded fasta file <span class="samp">ribogrove_28.234_sequences.fasta.gz</span>, consider the following examples of sequence selection using <span class="samp">seqkit grep</span>:</p>
+<p>Given the downloaded fasta file <span class="samp">ribogrove_32.238_sequences.fasta.gz</span>, consider the following examples of sequence selection using <span class="samp">seqkit grep</span>:</p>
 <p><strong>Example 1</strong>. Select a single sequence by SeqID.</p>
-<p class="samp-highl samp-vwide">seqkit grep -p "GCF_000978375.1:NZ_CP009686.1:8908-10459:plus" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -p "GCF_000978375.1:NZ_CP009686.1:8908-10459:plus" ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">The <span class="samp">-p</span> option sets a pattern to search in fasta headers (only in sequence IDs, actually).</p>
 <p><strong>Example 2</strong>. Select all gene sequences of a single RefSeq genomic sequence by accession number <span class="samp">NZ_CP009686.1</span>.</p>
-<p class="samp-highl samp-vwide">seqkit grep -nrp ":NZ_CP009686.1:" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -nrp ":NZ_CP009686.1:" ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">Here, two more options are required: <span class="samp">-n</span> and <span class="samp">-r</span>. The former tells the program to match the whole headers instead of IDs only. The latter tells the program to include partial matches into output, i.e. if the pattern is a substring of a header, the header will be printed to output.</p>
 <p class="samp-comment">To ensure search specificity, surround the Accession.Version with colons (<span class="samp-highl">:</span>).</p>
 <p><strong>Example 3</strong>. Select all gene sequences of a single genome (Assembly accession <a href="https://www.ncbi.nlm.nih.gov/assembly/GCF_019357495.1">GCF_019357495.1</a>).</p>
-<p class="samp-highl samp-vwide">seqkit grep -nrp "GCF_019357495.1:" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -nrp "GCF_019357495.1:" ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">To ensure search specificity, put a colon (<span class="samp-highl">:</span>) after the assembly accession.</p>
 <p><strong>Example 4</strong>. Select all actinobacterial sequences.</p>
-<p class="samp-highl samp-vwide">seqkit grep -nrp ";p__Actinobacteria;" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -nrp ";p__Actinobacteria;" ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">To ensure search specificity, surround the taxonomy name with semicolons (<span class="samp-highl">;</span>).</p>
 <p><strong>Example 5</strong>. Select all sequences originating from category 1 genomes.</p>
-<p class="samp-highl samp-vwide">seqkit grep -nrp "category:1" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -nrp "category:1" ribogrove_32.238_sequences.fasta.gz</p>
 <p><strong>Example 6</strong>. Select all sequences except for those belonging to <i>Bacillota</i>.</p>
-<p class="samp-highl samp-vwide">seqkit grep -nvrp ";p__Bacillota;" ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit grep -nvrp ";p__Bacillota;" ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">Recognize the <span class="samp">-v</span> option within the option sequence <span class="samp">-nvrp</span>. This option inverts match, i.e. output will comprise sequences, headers of which do <strong>not</strong> contain the substring “<span class="samp">;p__Bacillota;</span>”.</p>
 <div id="select-by-len" class="pad-anchor"></div>
 <h4>Search sequences by length</h4>
 <p>You can use the <span class="samp">seqkit seq</span> program to select sequences by length.</p>
 <p><strong>Example 1</strong>. Select all sequences longer than 1600 bp.</p>
-<p class="samp-highl samp-vwide">seqkit seq -m 1601 ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit seq -m 1601 ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">The <span class="samp">-m</span> option sets the minimum length of a sequence to be printed to output.</p>
 <p><strong>Example 2</strong>. Select all sequences shorter than 1500 bp.</p>
-<p class="samp-highl samp-vwide">seqkit seq -M 1499 ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit seq -M 1499 ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">The <span class="samp">-M</span> option sets the maximum length of a sequence to be printed to output.</p>
 <p><strong>Example 3</strong>. Select all sequences having length in range [1500, 1600] bp.</p>
-<p class="samp-highl samp-vwide">seqkit seq -m 1500 -M 1600 ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit seq -m 1500 -M 1600 ribogrove_32.238_sequences.fasta.gz</p>
 <div id="select-head" class="pad-anchor"></div>
 <h4>Selecting header data</h4>
 <p>It is sometimes useful to retrieve only header information from a fasta file. You can use the <span class="samp">seqkit seq</span> program for it.</p>
 <p><strong>Example 1</strong>. Select all headers.</p>
-<p class="samp-highl samp-vwide">seqkit seq -n ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit seq -n ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">The <span class="samp">-n</span> option tells the program to output only headers.</p>
 <p><strong>Example 2</strong>. Select all SeqIDs (header parts before the first space).</p>
-<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_28.234_sequences.fasta.gz</p>
+<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_32.238_sequences.fasta.gz</p>
 <p class="samp-comment">The <span class="samp">-i</span> option tells the program to output only sequence IDs.</p>
 <p><strong>Example 3</strong>. Select all RefSeq “Assession.Version”s.</p>
-<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_28.234_sequences.fasta.gz | cut -f2 -d':' | sort | uniq</p>
+<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_32.238_sequences.fasta.gz | cut -f2 -d':' | sort | uniq</p>
 <p class="samp-comment">This might be done only if you have <span class="samp">cut</span>, <span class="samp">sort</span> and <span class="samp">uniq</span> utilities installed (Linux and Mac OS systems should have them built-in).</p>
 <p><strong>Example 4</strong>. Select all Assembly accessions.</p>
-<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_28.234_sequences.fasta.gz | cut -f1 -d':' | sort | uniq</p>
+<p class="samp-highl samp-vwide">seqkit seq -ni ribogrove_32.238_sequences.fasta.gz | cut -f1 -d':' | sort | uniq</p>
 <p class="samp-comment">This might be done only if you have <span class="samp">cut</span>, <span class="samp">sort</span> and <span class="samp">uniq</span> utilities installed (Linux and Mac OS systems should have them built-in).</p>
 <p><strong>Example 5</strong>. Select all phylum names.</p>
-<p class="samp-highl samp-vwide">seqkit seq -n ribogrove_28.234_sequences.fasta.gz | grep -Eo ';p__[^;]+' | sed -E 's/;|p__//g' | sort | uniq</p>
+<p class="samp-highl samp-vwide">seqkit seq -n ribogrove_32.238_sequences.fasta.gz | grep -Eo ';p__[^;]+' | sed -E 's/;|p__//g' | sort | uniq</p>
 <p class="samp-comment">This might be done only if you have <span class="samp">grep</span>, <span class="samp">sed</span>, <span class="samp">sort</span> and <span class="samp">uniq</span> utilities installed (Linux and Mac OS systems should have them built-in).</p>
 <hr>
 <div id="contacts" class="pad-anchor"></div>
@@ -5138,7 +5587,7 @@ The taxonomic names are separated and flanked by semicolons (<span class="samp-h
 <p>You can also cite RiboGrove itself on Zenodo:</p>
 <ul>
   <li>RiboGrove of no particular release: <a href="https://doi.org/10.5281/zenodo.17190266">DOI: 10.5281/zenodo.17190266</a>;</li>
-  <li>RiboGrove release 19203399 specifically: <a href="https://doi.org/10.5281/zenodo.19203399">DOI: 10.5281/zenodo.19203399</a>.</li>
+  <li>RiboGrove release 24714906 specifically: <a href="https://doi.org/10.5281/zenodo.24714906">DOI: 10.5281/zenodo.24714906</a>.</li>
 </ul>
 <hr>
 <div id="faq" class="pad-anchor"></div>
@@ -5157,7 +5606,7 @@ The taxonomic names are separated and flanked by semicolons (<span class="samp-h
 </details></div>
 <br>
 <hr>
-<p>RiboGrove, 2026-03-24</p>
+<p>RiboGrove, 2026-12-01</p>
 </div>
 </body>
 </html>
